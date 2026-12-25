@@ -207,6 +207,10 @@
     <display-name>SongTV Russia HD</display-name>
     <url>https://tv.mail.ru/erevan/channel/2486/</url>
   </channel>
+  <channel id="cvetnyashki.tv">
+    <display-name>Цветняшки ТВ HD</display-name>
+    <url>https://mobikino.kz/channels/6b059d54b4a69b71e880cf6f/program</url>
+  </channel>
   <programme start="20261225233000 +0400" stop="20261226001000 +0400" channel="1tv.am">
     <title lang="hy">Հ/Ս «Հադսոն և Ռեքս»</title>
     <icon src="https://1tv.am/images/program/1/377/66.jpeg" />
@@ -1525,6 +1529,10 @@
   <programme start="20261226122000 +0400" stop="20261226130000 +0400" channel="am3abr">
     <title lang="hy">Լուրեր հավելված</title>
     <icon src="https://1tv.am/images/program/1/471/1.jpeg" />
+  </programme>
+  <programme start="20261226130000 +0400" stop="20261226132000 +0400" channel="am3abr">
+    <title lang="hy">Լուրեր</title>
+    <icon src="https://1tv.am/images/program/1/204/274x300.jpeg" />
   </programme>
   <programme start="20261226000000 +0400" stop="20261226000300 +0400" channel="atv.am">
     <title lang="hy">Օրհներգ</title>
@@ -19684,7 +19692,7 @@
   </programme>
   <programme start="20261226000000 +0400" stop="20261226010000 +0400" channel="1tvinternational.am">
     <title lang="hy">Հարցազրույց Աննա Դանիելյանի հետ</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798233084" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798233813" />
   </programme>
   <programme start="20261226010000 +0400" stop="20261226020000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
@@ -20611,5 +20619,440 @@
   </programme>
   <programme start="20261228000000 +0400" stop="20261228020000 +0400" channel="songtvrussia.hd">
     <title lang="en">Line-up</title>
+  </programme>
+  <programme start="20261226000000 +0400" stop="20261226012400 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим китайский с Цветняшками</title>
+    <desc lang="ru">Любимые персонажи теперь поют на китайском! Яркие развивающие видео созданы для лёгкого погружения малышей в новую языковую среду. Включайте официальные плейлисты и запоминайте первые слова в игровой форме!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZjQvODQvZjQ4NDYwYjQwMWJkNjRjYTYzYjdhMzZmODJkMzc0Y2I=" />
+  </programme>
+  <programme start="20261226012400 +0400" stop="20261226024800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим кыргызский с Цветняшками</title>
+    <desc lang="ru">Любимые персонажи теперь поют на кыргызском! Яркие развивающие видео созданы для лёгкого погружения малышей в новую языковую среду. Пойте вместе с нами и запоминайте первые слова в игровой форме!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNTEvM2UvNTEzZWNkOTIzNjZmNjU2NmViZTY4Zjk3MTFjODMzMTg=" />
+  </programme>
+  <programme start="20261226024800 +0400" stop="20261226041100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим татарский с Цветняшками</title>
+    <desc lang="ru">Осваивать татарскую речь теперь можно в самом раннем возрасте! Полезная программа построена на запоминающихся куплетах. Ритмичные видео помогают детям легко улавливать правильное произношение и учиться в игровой форме</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvOTMvYzcvOTNjNzc0YTZjNjJiMDZhNDM2YWM3YTU5ZWJmODY4ZTE=" />
+  </programme>
+  <programme start="20261226041100 +0400" stop="20261226052300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим якутский с Цветняшками</title>
+    <desc lang="ru">Осваивать якутскую речь теперь можно в самом раннем возрасте. Увлекательная программа построена на запоминающихся куплетах. Короткие развивающие видео помогают детям легко улавливать произношение и учиться в игровой форме</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNDMvNTQvNDM1NDJkYzc3OWUyOGFiOGI1ZDEwMDY4MWE1ZDBjOTI=" />
+  </programme>
+  <programme start="20261226052300 +0400" stop="20261226055800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим испанский с Цветняшками</title>
+    <desc lang="ru">Осваивать испанскую речь теперь можно в лёгкой форме. Программа состоит из запоминающихся куплетов. Короткие развивающие видео помогают детям без труда улавливать правильное произношение и обучаться во время отдыха</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZDgvMTQvZDgxNGJlYWMxZjA2ZTcxZDdjZGMwZjYzNDBmYTllOWI=" />
+  </programme>
+  <programme start="20261226055800 +0400" stop="20261226070500 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим арабский с Цветняшками</title>
+    <desc lang="ru">Знакомиться с арабской речью теперь можно с самого детства. Полезная программа построена на запоминающихся куплетах. Развивающие видео помогают детям без труда улавливать правильное произношение и обучаться во время отдыха</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZTUvY2QvZTVjZDgzMDI5MTcyNTc4Y2NmYWEyY2NlYTE1ZDYxNTI=" />
+  </programme>
+  <programme start="20261226070500 +0400" stop="20261226073000 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим корейский с Цветняшками</title>
+    <desc lang="ru">Знакомиться с корейской речью теперь можно с раннего возраста. Развивающая программа состоит из запоминающихся куплетов. Короткие видео помогают детям без труда улавливать произношение и обучаться во время отдыха</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvN2EvMTQvN2ExNDE4YjdhNGEzMjVmNTgyODFiMGFhNmVkNTU1MmI=" />
+  </programme>
+  <programme start="20261226073000 +0400" stop="20261226081800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим английский с Цветняшками</title>
+    <desc lang="ru">Любимые герои развивающего мультфильма теперь поют на английском! Музыкальные видео созданы для лёгкого обучения малышей. Программа проверена методистами онлайн-школы</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvYWIvZmYvYWJmZjMzYWY4ZTBjZGUwMWE5YTRlNTI2MzU5YzFlNDc=" />
+  </programme>
+  <programme start="20261226081800 +0400" stop="20261226094400 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Фильмы Цветняшек</title>
+    <desc lang="ru">Это мультсериал для самых маленьких. Благодаря красочной анимации и запоминающимся песенкам, он увлекает детей и в весёлой форме помогает развивать различные навыки</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvY2EvM2MvY2EzYzc1ODY4NTM0ZjY5ZjIyZjI2MzQ4ZGRmOTk5N2Y=" />
+  </programme>
+  <programme start="20261226094400 +0400" stop="20261226100800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Песни цветняшек</title>
+    <desc lang="ru">Добрые и развивающие песенки для малышей от героев красочного мультсериала "Цветняшки". Они продолжают познавать мир, учиться только хорошему и весело петь об этом. Присоединяйся!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZWQvM2MvZWQzYzU4MjE2MDZhZTYyMjk1M2U2NzUyOGQ0Y2NkMzM=" />
+  </programme>
+  <programme start="20261226100800 +0400" stop="20261226103500 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Мультишкола Цветняшек</title>
+    <desc lang="ru">Настоящие развивающие занятия собраны в одной программе! Короткие познавательные видео знакомят детей с важными базовыми знаниями, цифрами и буквами. Включайте обучающие выпуски для эффективного и интересного домашнего обучения вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZjYvMjIvZjYyMjg0MTc5MmJlYmNiYzljNzIzNTVmMmEyZjZhNjQ=" />
+  </programme>
+  <programme start="20261226103500 +0400" stop="20261226103900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Буквогород</title>
+    <desc lang="ru">Ожившие буквы русского алфавита живут в волшебном городе, поют, играют и знакомят малышей с новыми словами. Яркие короткие истории помогают легко запоминать буквы и делают обучение увлекательным</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvODgvNmIvODg2Yjg1NzQ5MTdjYTQ4NDFlZGRjNzA2YjhiZjhlNDk=" />
+  </programme>
+  <programme start="20261226103900 +0400" stop="20261226105800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Лола и Цифры</title>
+    <desc lang="ru">Лола, игривая маленькая девочка, постоянно находится в движении и всегда готова посчитать вместе со своими друзьями от 1 до 10. Давайте посчитаем вместе с ними!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMzMvY2EvMzNjYTQzM2Y3MjI0YmU2NzIxNzQxYjk3YTIzNDA0ZDI=" />
+  </programme>
+  <programme start="20261226105800 +0400" stop="20261226122300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Фильмы Цветняшек</title>
+    <desc lang="ru">Это мультсериал для самых маленьких. Благодаря красочной анимации и запоминающимся песенкам, он увлекает детей и в весёлой форме помогает развивать различные навыки</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvY2EvM2MvY2EzYzc1ODY4NTM0ZjY5ZjIyZjI2MzQ4ZGRmOTk5N2Y=" />
+  </programme>
+  <programme start="20261226122300 +0400" stop="20261226124800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Цветняшки Mix</title>
+    <desc lang="ru">Универсальная подборка лучших выпусков объединила разные форматы в одной программе! Динамичные видео помогают детям переключать внимание, подпевать и узнавать новое. Включайте этот сборник для бодрого дня и всестороннего развития вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMzQvNDQvMzQ0NDhhYTFiODc3ZTBiNWM3MjJiZTUwY2U3NGFiZTA=" />
+  </programme>
+  <programme start="20261226124800 +0400" stop="20261226132400 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Супер Мяу</title>
+    <desc lang="ru">Пятеро котят с необычными способностями попадают в школу для супергероев. Каждый из них обладает суперсилой, но пока ещё не умеет ею пользоваться. Свои способности герои получили с самого рождения, а использовать их будут для добрых дел</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmYvMmUvNmYyZTI3M2Y3YzQwNTI4NGExNGViM2NmZmY5ODc3NmM=" />
+  </programme>
+  <programme start="20261226132400 +0400" stop="20261226134200 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Песни цветняшек</title>
+    <desc lang="ru">Добрые и развивающие песенки для малышей от героев красочного мультсериала "Цветняшки". Они продолжают познавать мир, учиться только хорошему и весело петь об этом. Присоединяйся!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZWQvM2MvZWQzYzU4MjE2MDZhZTYyMjk1M2U2NzUyOGQ0Y2NkMzM=" />
+  </programme>
+  <programme start="20261226134200 +0400" stop="20261226142900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим английский с Цветняшками</title>
+    <desc lang="ru">Любимые герои развивающего мультфильма теперь поют на английском! Музыкальные видео созданы для лёгкого обучения малышей. Программа проверена методистами онлайн-школы</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvYWIvZmYvYWJmZjMzYWY4ZTBjZGUwMWE5YTRlNTI2MzU5YzFlNDc=" />
+  </programme>
+  <programme start="20261226142900 +0400" stop="20261226151100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Марафон мультфильмов</title>
+    <desc lang="ru">Эта передача создана специально для раннего развития детей. Простые и понятные сюжеты несут исключительно пользу, учат добру и помогают малышам познавать окружающий мир</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNGMvODIvNGM4MjU3ZTAyZTc5YTExZTQ4ZWZiZTM4ODU5MzllYTA=" />
+  </programme>
+  <programme start="20261226151100 +0400" stop="20261226152100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Сказки Цветняшек</title>
+    <desc lang="ru">Чудесные повествования собраны в одной программе! Мягкие развивающие видео знакомят детей с удивительными мирами, учат сопереживанию и честности. Включайте художественные рассказы для уютного, спокойного и полезного отдыха вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvODMvN2EvODM3YTJkNjhjNTVjNjE0NGRmMWI3OWQ3NWU3ZGJlNDQ=" />
+  </programme>
+  <programme start="20261226152100 +0400" stop="20261226152700 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Истории Цветняшек</title>
+    <desc lang="ru">Интересные сюжетные зарисовки собраны в одной программе! Короткие развивающие видео знакомят детей с важными жизненными правилами, учат дружбе и хорошим манерам. Включайте познавательные рассказы для спокойного и полезного досуга вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNjUvMmYvNjUyZmYzZDJlN2NiNmZlNGQ1MjRkNzkzYWM4NWYwZmI=" />
+  </programme>
+  <programme start="20261226152700 +0400" stop="20261226154000 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Цветняшки Mix</title>
+    <desc lang="ru">Универсальная подборка лучших выпусков объединила разные форматы в одной программе! Динамичные видео помогают детям переключать внимание, подпевать и узнавать новое. Включайте этот сборник для бодрого дня и всестороннего развития вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMzQvNDQvMzQ0NDhhYTFiODc3ZTBiNWM3MjJiZTUwY2U3NGFiZTA=" />
+  </programme>
+  <programme start="20261226154000 +0400" stop="20261226160900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Супер Мяу</title>
+    <desc lang="ru">Пятеро котят с необычными способностями попадают в школу для супергероев. Каждый из них обладает суперсилой, но пока ещё не умеет ею пользоваться. Свои способности герои получили с самого рождения, а использовать их будут для добрых дел</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmYvMmUvNmYyZTI3M2Y3YzQwNTI4NGExNGViM2NmZmY5ODc3NmM=" />
+  </programme>
+  <programme start="20261226160900 +0400" stop="20261226163000 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Песни цветняшек</title>
+    <desc lang="ru">Добрые и развивающие песенки для малышей от героев красочного мультсериала "Цветняшки". Они продолжают познавать мир, учиться только хорошему и весело петь об этом. Присоединяйся!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZWQvM2MvZWQzYzU4MjE2MDZhZTYyMjk1M2U2NzUyOGQ0Y2NkMzM=" />
+  </programme>
+  <programme start="20261226163000 +0400" stop="20261226164200 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Мультишкола Цветняшек</title>
+    <desc lang="ru">Настоящие развивающие занятия собраны в одной программе! Короткие познавательные видео знакомят детей с важными базовыми знаниями, цифрами и буквами. Включайте обучающие выпуски для эффективного и интересного домашнего обучения вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZjYvMjIvZjYyMjg0MTc5MmJlYmNiYzljNzIzNTVmMmEyZjZhNjQ=" />
+  </programme>
+  <programme start="20261226164200 +0400" stop="20261226164700 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Буквогород</title>
+    <desc lang="ru">Ожившие буквы русского алфавита живут в волшебном городе, поют, играют и знакомят малышей с новыми словами. Яркие короткие истории помогают легко запоминать буквы и делают обучение увлекательным</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvODgvNmIvODg2Yjg1NzQ5MTdjYTQ4NDFlZGRjNzA2YjhiZjhlNDk=" />
+  </programme>
+  <programme start="20261226164700 +0400" stop="20261226170800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Лола и Цифры</title>
+    <desc lang="ru">Лола, игривая маленькая девочка, постоянно находится в движении и всегда готова посчитать вместе со своими друзьями от 1 до 10. Давайте посчитаем вместе с ними!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMzMvY2EvMzNjYTQzM2Y3MjI0YmU2NzIxNzQxYjk3YTIzNDA0ZDI=" />
+  </programme>
+  <programme start="20261226170800 +0400" stop="20261226173700 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим английский с Цветняшками</title>
+    <desc lang="ru">Любимые герои развивающего мультфильма теперь поют на английском! Музыкальные видео созданы для лёгкого обучения малышей. Программа проверена методистами онлайн-школы</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvYWIvZmYvYWJmZjMzYWY4ZTBjZGUwMWE5YTRlNTI2MzU5YzFlNDc=" />
+  </programme>
+  <programme start="20261226173700 +0400" stop="20261226181800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Марафон мультфильмов</title>
+    <desc lang="ru">Эта передача создана специально для раннего развития детей. Простые и понятные сюжеты несут исключительно пользу, учат добру и помогают малышам познавать окружающий мир</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNGMvODIvNGM4MjU3ZTAyZTc5YTExZTQ4ZWZiZTM4ODU5MzllYTA=" />
+  </programme>
+  <programme start="20261226181800 +0400" stop="20261226183600 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Шоу Цветняшек</title>
+    <desc lang="ru">Красочные видео помогают детям весело проводить время, подпевать и выполнять несложные задания. Включайте весёлую подборку для бодрого дня и активного развития вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZmQvZmUvZmRmZWJmYjA0MmExNGIxZDFlNmVkZmIxODZmNjFmN2E=" />
+  </programme>
+  <programme start="20261226183600 +0400" stop="20261226184100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Хиты Цветняшек</title>
+    <desc lang="ru">Сборник лучших музыкальных треков собран в одной программе! Зажигательные развивающие видео помогают детям весело проводить время, подпевать и активно двигаться. Включайте подборку для бодрого дня и отличного настроения вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmEvOWEvNmE5YThiYTUzN2Y5ZWQxNTc0YzNjMTE0ODIwMTAwYTc=" />
+  </programme>
+  <programme start="20261226184100 +0400" stop="20261226191100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Супер Мяу</title>
+    <desc lang="ru">Пятеро котят с необычными способностями попадают в школу для супергероев. Каждый из них обладает суперсилой, но пока ещё не умеет ею пользоваться. Свои способности герои получили с самого рождения, а использовать их будут для добрых дел</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmYvMmUvNmYyZTI3M2Y3YzQwNTI4NGExNGViM2NmZmY5ODc3NmM=" />
+  </programme>
+  <programme start="20261226191100 +0400" stop="20261226195300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Марафон мультфильмов</title>
+    <desc lang="ru">Эта передача создана специально для раннего развития детей. Простые и понятные сюжеты несут исключительно пользу, учат добру и помогают малышам познавать окружающий мир</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNGMvODIvNGM4MjU3ZTAyZTc5YTExZTQ4ZWZiZTM4ODU5MzllYTA=" />
+  </programme>
+  <programme start="20261226195300 +0400" stop="20261226195900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Хиты Цветняшек</title>
+    <desc lang="ru">Сборник лучших музыкальных треков собран в одной программе! Зажигательные развивающие видео помогают детям весело проводить время, подпевать и активно двигаться. Включайте подборку для бодрого дня и отличного настроения вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmEvOWEvNmE5YThiYTUzN2Y5ZWQxNTc0YzNjMTE0ODIwMTAwYTc=" />
+  </programme>
+  <programme start="20261226195900 +0400" stop="20261226201700 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Песни цветняшек</title>
+    <desc lang="ru">Добрые и развивающие песенки для малышей от героев красочного мультсериала "Цветняшки". Они продолжают познавать мир, учиться только хорошему и весело петь об этом. Присоединяйся!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZWQvM2MvZWQzYzU4MjE2MDZhZTYyMjk1M2U2NzUyOGQ0Y2NkMzM=" />
+  </programme>
+  <programme start="20261226201700 +0400" stop="20261226205900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Марафон мультфильмов</title>
+    <desc lang="ru">Эта передача создана специально для раннего развития детей. Простые и понятные сюжеты несут исключительно пользу, учат добру и помогают малышам познавать окружающий мир</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNGMvODIvNGM4MjU3ZTAyZTc5YTExZTQ4ZWZiZTM4ODU5MzllYTA=" />
+  </programme>
+  <programme start="20261226205900 +0400" stop="20261226210300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Хиты Цветняшек</title>
+    <desc lang="ru">Сборник лучших музыкальных треков собран в одной программе! Зажигательные развивающие видео помогают детям весело проводить время, подпевать и активно двигаться. Включайте подборку для бодрого дня и отличного настроения вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmEvOWEvNmE5YThiYTUzN2Y5ZWQxNTc0YzNjMTE0ODIwMTAwYTc=" />
+  </programme>
+  <programme start="20261226210300 +0400" stop="20261226211400 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Крут</title>
+    <desc lang="ru">У малышей Цветняшек появляется новый замечательный друг Крут, который всегда их поддержит с помощью добрых песенок, полезных советов и любимого хоккея</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZGYvNzcvZGY3N2Y3ZGU3MjQxNjNiODUxZjI3ZjRlOWZlNDRiNDc=" />
+  </programme>
+  <programme start="20261226211400 +0400" stop="20261226214400 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Цветняшки. Колыбельные</title>
+    <desc lang="ru">Герои музыкального мультсериала готовятся ко сну с помощью самых добрых и нежных песенок, спетых с любовью. После весёлого, насыщенного дня, полного открытий и приключений, малыши успокаиваются под приятную мелодию</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMTAvY2EvMTBjYTY2MzFmZWQ2Y2I2OTcyMGRmOGFmMWNmYjQyNWM=" />
+  </programme>
+  <programme start="20261226214400 +0400" stop="20261226215900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Колыбельные на английском</title>
+    <desc lang="ru">Спокойные песни на иностранном языке создадут уютную атмосферу для вечернего засыпания. Короткие развивающие видео с мягким звуковым сопровождением помогают малышам расслабиться после активного дня и одновременно привыкнуть к новой речи</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNzEvNTEvNzE1MTMxNjFmODNlZTIxNzIzOGQ3ODVmNDhkMTVjZmU=" />
+  </programme>
+  <programme start="20261226215900 +0400" stop="20261226223000 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим английский с Цветняшками</title>
+    <desc lang="ru">Любимые герои развивающего мультфильма теперь поют на английском! Музыкальные видео созданы для лёгкого обучения малышей. Программа проверена методистами онлайн-школы</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvYWIvZmYvYWJmZjMzYWY4ZTBjZGUwMWE5YTRlNTI2MzU5YzFlNDc=" />
+  </programme>
+  <programme start="20261226223000 +0400" stop="20261226231300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Пчелография</title>
+    <desc lang="ru">У самого синего моря жила-была девочка Рената. Она растила красивые, ароматные розы и дружила с Пчёлкой Жу-жу. Однажды Родители купили Ренате резиновый глобус, чтобы изучать географию…</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMzYvYzYvMzZjNjIyNTg5YmExNGIzYTAxNjNhNTc1NzQ5MGEzYTY=" />
+  </programme>
+  <programme start="20261226231300 +0400" stop="20261227002400 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим китайский с Цветняшками</title>
+    <desc lang="ru">Любимые персонажи теперь поют на китайском! Яркие развивающие видео созданы для лёгкого погружения малышей в новую языковую среду. Включайте официальные плейлисты и запоминайте первые слова в игровой форме!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZjQvODQvZjQ4NDYwYjQwMWJkNjRjYTYzYjdhMzZmODJkMzc0Y2I=" />
+  </programme>
+  <programme start="20261227002400 +0400" stop="20261227014100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим кыргызский с Цветняшками</title>
+    <desc lang="ru">Любимые персонажи теперь поют на кыргызском! Яркие развивающие видео созданы для лёгкого погружения малышей в новую языковую среду. Пойте вместе с нами и запоминайте первые слова в игровой форме!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNTEvM2UvNTEzZWNkOTIzNjZmNjU2NmViZTY4Zjk3MTFjODMzMTg=" />
+  </programme>
+  <programme start="20261227014100 +0400" stop="20261227031000 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим татарский с Цветняшками</title>
+    <desc lang="ru">Осваивать татарскую речь теперь можно в самом раннем возрасте! Полезная программа построена на запоминающихся куплетах. Ритмичные видео помогают детям легко улавливать правильное произношение и учиться в игровой форме</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvOTMvYzcvOTNjNzc0YTZjNjJiMDZhNDM2YWM3YTU5ZWJmODY4ZTE=" />
+  </programme>
+  <programme start="20261227031000 +0400" stop="20261227043600 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим якутский с Цветняшками</title>
+    <desc lang="ru">Осваивать якутскую речь теперь можно в самом раннем возрасте. Увлекательная программа построена на запоминающихся куплетах. Короткие развивающие видео помогают детям легко улавливать произношение и учиться в игровой форме</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNDMvNTQvNDM1NDJkYzc3OWUyOGFiOGI1ZDEwMDY4MWE1ZDBjOTI=" />
+  </programme>
+  <programme start="20261227043600 +0400" stop="20261227050300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим испанский с Цветняшками</title>
+    <desc lang="ru">Осваивать испанскую речь теперь можно в лёгкой форме. Программа состоит из запоминающихся куплетов. Короткие развивающие видео помогают детям без труда улавливать правильное произношение и обучаться во время отдыха</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZDgvMTQvZDgxNGJlYWMxZjA2ZTcxZDdjZGMwZjYzNDBmYTllOWI=" />
+  </programme>
+  <programme start="20261227050300 +0400" stop="20261227062000 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим арабский с Цветняшками</title>
+    <desc lang="ru">Знакомиться с арабской речью теперь можно с самого детства. Полезная программа построена на запоминающихся куплетах. Развивающие видео помогают детям без труда улавливать правильное произношение и обучаться во время отдыха</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZTUvY2QvZTVjZDgzMDI5MTcyNTc4Y2NmYWEyY2NlYTE1ZDYxNTI=" />
+  </programme>
+  <programme start="20261227062000 +0400" stop="20261227073000 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим корейский с Цветняшками</title>
+    <desc lang="ru">Знакомиться с корейской речью теперь можно с раннего возраста. Развивающая программа состоит из запоминающихся куплетов. Короткие видео помогают детям без труда улавливать произношение и обучаться во время отдыха</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvN2EvMTQvN2ExNDE4YjdhNGEzMjVmNTgyODFiMGFhNmVkNTU1MmI=" />
+  </programme>
+  <programme start="20261227073000 +0400" stop="20261227081700 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим английский с Цветняшками</title>
+    <desc lang="ru">Любимые герои развивающего мультфильма теперь поют на английском! Музыкальные видео созданы для лёгкого обучения малышей. Программа проверена методистами онлайн-школы</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvYWIvZmYvYWJmZjMzYWY4ZTBjZGUwMWE5YTRlNTI2MzU5YzFlNDc=" />
+  </programme>
+  <programme start="20261227081700 +0400" stop="20261227092800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Фильмы Цветняшек</title>
+    <desc lang="ru">Это мультсериал для самых маленьких. Благодаря красочной анимации и запоминающимся песенкам, он увлекает детей и в весёлой форме помогает развивать различные навыки</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvY2EvM2MvY2EzYzc1ODY4NTM0ZjY5ZjIyZjI2MzQ4ZGRmOTk5N2Y=" />
+  </programme>
+  <programme start="20261227092800 +0400" stop="20261227095100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Песни цветняшек</title>
+    <desc lang="ru">Добрые и развивающие песенки для малышей от героев красочного мультсериала "Цветняшки". Они продолжают познавать мир, учиться только хорошему и весело петь об этом. Присоединяйся!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZWQvM2MvZWQzYzU4MjE2MDZhZTYyMjk1M2U2NzUyOGQ0Y2NkMzM=" />
+  </programme>
+  <programme start="20261227095100 +0400" stop="20261227101600 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Мультишкола Цветняшек</title>
+    <desc lang="ru">Настоящие развивающие занятия собраны в одной программе! Короткие познавательные видео знакомят детей с важными базовыми знаниями, цифрами и буквами. Включайте обучающие выпуски для эффективного и интересного домашнего обучения вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZjYvMjIvZjYyMjg0MTc5MmJlYmNiYzljNzIzNTVmMmEyZjZhNjQ=" />
+  </programme>
+  <programme start="20261227101600 +0400" stop="20261227102000 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Буквогород</title>
+    <desc lang="ru">Ожившие буквы русского алфавита живут в волшебном городе, поют, играют и знакомят малышей с новыми словами. Яркие короткие истории помогают легко запоминать буквы и делают обучение увлекательным</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvODgvNmIvODg2Yjg1NzQ5MTdjYTQ4NDFlZGRjNzA2YjhiZjhlNDk=" />
+  </programme>
+  <programme start="20261227102000 +0400" stop="20261227103900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Лола и Цифры</title>
+    <desc lang="ru">Лола, игривая маленькая девочка, постоянно находится в движении и всегда готова посчитать вместе со своими друзьями от 1 до 10. Давайте посчитаем вместе с ними!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMzMvY2EvMzNjYTQzM2Y3MjI0YmU2NzIxNzQxYjk3YTIzNDA0ZDI=" />
+  </programme>
+  <programme start="20261227103900 +0400" stop="20261227113900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Фильмы Цветняшек</title>
+    <desc lang="ru">Это мультсериал для самых маленьких. Благодаря красочной анимации и запоминающимся песенкам, он увлекает детей и в весёлой форме помогает развивать различные навыки</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvY2EvM2MvY2EzYzc1ODY4NTM0ZjY5ZjIyZjI2MzQ4ZGRmOTk5N2Y=" />
+  </programme>
+  <programme start="20261227113900 +0400" stop="20261227121200 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Цветняшки Mix</title>
+    <desc lang="ru">Универсальная подборка лучших выпусков объединила разные форматы в одной программе! Динамичные видео помогают детям переключать внимание, подпевать и узнавать новое. Включайте этот сборник для бодрого дня и всестороннего развития вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMzQvNDQvMzQ0NDhhYTFiODc3ZTBiNWM3MjJiZTUwY2U3NGFiZTA=" />
+  </programme>
+  <programme start="20261227121200 +0400" stop="20261227124700 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Супер Мяу</title>
+    <desc lang="ru">Пятеро котят с необычными способностями попадают в школу для супергероев. Каждый из них обладает суперсилой, но пока ещё не умеет ею пользоваться. Свои способности герои получили с самого рождения, а использовать их будут для добрых дел</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmYvMmUvNmYyZTI3M2Y3YzQwNTI4NGExNGViM2NmZmY5ODc3NmM=" />
+  </programme>
+  <programme start="20261227124700 +0400" stop="20261227131300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Песни цветняшек</title>
+    <desc lang="ru">Добрые и развивающие песенки для малышей от героев красочного мультсериала "Цветняшки". Они продолжают познавать мир, учиться только хорошему и весело петь об этом. Присоединяйся!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZWQvM2MvZWQzYzU4MjE2MDZhZTYyMjk1M2U2NzUyOGQ0Y2NkMzM=" />
+  </programme>
+  <programme start="20261227131300 +0400" stop="20261227134300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим английский с Цветняшками</title>
+    <desc lang="ru">Любимые герои развивающего мультфильма теперь поют на английском! Музыкальные видео созданы для лёгкого обучения малышей. Программа проверена методистами онлайн-школы</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvYWIvZmYvYWJmZjMzYWY4ZTBjZGUwMWE5YTRlNTI2MzU5YzFlNDc=" />
+  </programme>
+  <programme start="20261227134300 +0400" stop="20261227143200 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Марафон мультфильмов</title>
+    <desc lang="ru">Эта передача создана специально для раннего развития детей. Простые и понятные сюжеты несут исключительно пользу, учат добру и помогают малышам познавать окружающий мир</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNGMvODIvNGM4MjU3ZTAyZTc5YTExZTQ4ZWZiZTM4ODU5MzllYTA=" />
+  </programme>
+  <programme start="20261227143200 +0400" stop="20261227144300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Сказки Цветняшек</title>
+    <desc lang="ru">Чудесные повествования собраны в одной программе! Мягкие развивающие видео знакомят детей с удивительными мирами, учат сопереживанию и честности. Включайте художественные рассказы для уютного, спокойного и полезного отдыха вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvODMvN2EvODM3YTJkNjhjNTVjNjE0NGRmMWI3OWQ3NWU3ZGJlNDQ=" />
+  </programme>
+  <programme start="20261227144300 +0400" stop="20261227144800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Истории Цветняшек</title>
+    <desc lang="ru">Интересные сюжетные зарисовки собраны в одной программе! Короткие развивающие видео знакомят детей с важными жизненными правилами, учат дружбе и хорошим манерам. Включайте познавательные рассказы для спокойного и полезного досуга вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNjUvMmYvNjUyZmYzZDJlN2NiNmZlNGQ1MjRkNzkzYWM4NWYwZmI=" />
+  </programme>
+  <programme start="20261227144800 +0400" stop="20261227151600 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Супер Мяу</title>
+    <desc lang="ru">Пятеро котят с необычными способностями попадают в школу для супергероев. Каждый из них обладает суперсилой, но пока ещё не умеет ею пользоваться. Свои способности герои получили с самого рождения, а использовать их будут для добрых дел</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmYvMmUvNmYyZTI3M2Y3YzQwNTI4NGExNGViM2NmZmY5ODc3NmM=" />
+  </programme>
+  <programme start="20261227151600 +0400" stop="20261227154100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Песни цветняшек</title>
+    <desc lang="ru">Добрые и развивающие песенки для малышей от героев красочного мультсериала "Цветняшки". Они продолжают познавать мир, учиться только хорошему и весело петь об этом. Присоединяйся!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZWQvM2MvZWQzYzU4MjE2MDZhZTYyMjk1M2U2NzUyOGQ0Y2NkMzM=" />
+  </programme>
+  <programme start="20261227154100 +0400" stop="20261227155700 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Мультишкола Цветняшек</title>
+    <desc lang="ru">Настоящие развивающие занятия собраны в одной программе! Короткие познавательные видео знакомят детей с важными базовыми знаниями, цифрами и буквами. Включайте обучающие выпуски для эффективного и интересного домашнего обучения вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZjYvMjIvZjYyMjg0MTc5MmJlYmNiYzljNzIzNTVmMmEyZjZhNjQ=" />
+  </programme>
+  <programme start="20261227155700 +0400" stop="20261227160100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Буквогород</title>
+    <desc lang="ru">Ожившие буквы русского алфавита живут в волшебном городе, поют, играют и знакомят малышей с новыми словами. Яркие короткие истории помогают легко запоминать буквы и делают обучение увлекательным</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvODgvNmIvODg2Yjg1NzQ5MTdjYTQ4NDFlZGRjNzA2YjhiZjhlNDk=" />
+  </programme>
+  <programme start="20261227160100 +0400" stop="20261227162100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Лола и Цифры</title>
+    <desc lang="ru">Лола, игривая маленькая девочка, постоянно находится в движении и всегда готова посчитать вместе со своими друзьями от 1 до 10. Давайте посчитаем вместе с ними!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMzMvY2EvMzNjYTQzM2Y3MjI0YmU2NzIxNzQxYjk3YTIzNDA0ZDI=" />
+  </programme>
+  <programme start="20261227162100 +0400" stop="20261227170300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим английский с Цветняшками</title>
+    <desc lang="ru">Любимые герои развивающего мультфильма теперь поют на английском! Музыкальные видео созданы для лёгкого обучения малышей. Программа проверена методистами онлайн-школы</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvYWIvZmYvYWJmZjMzYWY4ZTBjZGUwMWE5YTRlNTI2MzU5YzFlNDc=" />
+  </programme>
+  <programme start="20261227170300 +0400" stop="20261227174900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Марафон мультфильмов</title>
+    <desc lang="ru">Эта передача создана специально для раннего развития детей. Простые и понятные сюжеты несут исключительно пользу, учат добру и помогают малышам познавать окружающий мир</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNGMvODIvNGM4MjU3ZTAyZTc5YTExZTQ4ZWZiZTM4ODU5MzllYTA=" />
+  </programme>
+  <programme start="20261227174900 +0400" stop="20261227180500 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Шоу Цветняшек</title>
+    <desc lang="ru">Красочные видео помогают детям весело проводить время, подпевать и выполнять несложные задания. Включайте весёлую подборку для бодрого дня и активного развития вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZmQvZmUvZmRmZWJmYjA0MmExNGIxZDFlNmVkZmIxODZmNjFmN2E=" />
+  </programme>
+  <programme start="20261227180500 +0400" stop="20261227180900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Хиты Цветняшек</title>
+    <desc lang="ru">Сборник лучших музыкальных треков собран в одной программе! Зажигательные развивающие видео помогают детям весело проводить время, подпевать и активно двигаться. Включайте подборку для бодрого дня и отличного настроения вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmEvOWEvNmE5YThiYTUzN2Y5ZWQxNTc0YzNjMTE0ODIwMTAwYTc=" />
+  </programme>
+  <programme start="20261227180900 +0400" stop="20261227183800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Супер Мяу</title>
+    <desc lang="ru">Пятеро котят с необычными способностями попадают в школу для супергероев. Каждый из них обладает суперсилой, но пока ещё не умеет ею пользоваться. Свои способности герои получили с самого рождения, а использовать их будут для добрых дел</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmYvMmUvNmYyZTI3M2Y3YzQwNTI4NGExNGViM2NmZmY5ODc3NmM=" />
+  </programme>
+  <programme start="20261227183800 +0400" stop="20261227192300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Марафон мультфильмов</title>
+    <desc lang="ru">Эта передача создана специально для раннего развития детей. Простые и понятные сюжеты несут исключительно пользу, учат добру и помогают малышам познавать окружающий мир</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNGMvODIvNGM4MjU3ZTAyZTc5YTExZTQ4ZWZiZTM4ODU5MzllYTA=" />
+  </programme>
+  <programme start="20261227192300 +0400" stop="20261227192900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Хиты Цветняшек</title>
+    <desc lang="ru">Сборник лучших музыкальных треков собран в одной программе! Зажигательные развивающие видео помогают детям весело проводить время, подпевать и активно двигаться. Включайте подборку для бодрого дня и отличного настроения вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmEvOWEvNmE5YThiYTUzN2Y5ZWQxNTc0YzNjMTE0ODIwMTAwYTc=" />
+  </programme>
+  <programme start="20261227192900 +0400" stop="20261227195300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Песни цветняшек</title>
+    <desc lang="ru">Добрые и развивающие песенки для малышей от героев красочного мультсериала "Цветняшки". Они продолжают познавать мир, учиться только хорошему и весело петь об этом. Присоединяйся!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZWQvM2MvZWQzYzU4MjE2MDZhZTYyMjk1M2U2NzUyOGQ0Y2NkMzM=" />
+  </programme>
+  <programme start="20261227195300 +0400" stop="20261227204100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Марафон мультфильмов</title>
+    <desc lang="ru">Эта передача создана специально для раннего развития детей. Простые и понятные сюжеты несут исключительно пользу, учат добру и помогают малышам познавать окружающий мир</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNGMvODIvNGM4MjU3ZTAyZTc5YTExZTQ4ZWZiZTM4ODU5MzllYTA=" />
+  </programme>
+  <programme start="20261227204100 +0400" stop="20261227204800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Хиты Цветняшек</title>
+    <desc lang="ru">Сборник лучших музыкальных треков собран в одной программе! Зажигательные развивающие видео помогают детям весело проводить время, подпевать и активно двигаться. Включайте подборку для бодрого дня и отличного настроения вашего ребёнка</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNmEvOWEvNmE5YThiYTUzN2Y5ZWQxNTc0YzNjMTE0ODIwMTAwYTc=" />
+  </programme>
+  <programme start="20261227204800 +0400" stop="20261227210000 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Крут</title>
+    <desc lang="ru">У малышей Цветняшек появляется новый замечательный друг Крут, который всегда их поддержит с помощью добрых песенок, полезных советов и любимого хоккея</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZGYvNzcvZGY3N2Y3ZGU3MjQxNjNiODUxZjI3ZjRlOWZlNDRiNDc=" />
+  </programme>
+  <programme start="20261227210000 +0400" stop="20261227213100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Цветняшки. Колыбельные</title>
+    <desc lang="ru">Герои музыкального мультсериала готовятся ко сну с помощью самых добрых и нежных песенок, спетых с любовью. После весёлого, насыщенного дня, полного открытий и приключений, малыши успокаиваются под приятную мелодию</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMTAvY2EvMTBjYTY2MzFmZWQ2Y2I2OTcyMGRmOGFmMWNmYjQyNWM=" />
+  </programme>
+  <programme start="20261227213100 +0400" stop="20261227214800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Колыбельные на английском</title>
+    <desc lang="ru">Спокойные песни на иностранном языке создадут уютную атмосферу для вечернего засыпания. Короткие развивающие видео с мягким звуковым сопровождением помогают малышам расслабиться после активного дня и одновременно привыкнуть к новой речи</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNzEvNTEvNzE1MTMxNjFmODNlZTIxNzIzOGQ3ODVmNDhkMTVjZmU=" />
+  </programme>
+  <programme start="20261227214800 +0400" stop="20261227222900 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим английский с Цветняшками</title>
+    <desc lang="ru">Любимые герои развивающего мультфильма теперь поют на английском! Музыкальные видео созданы для лёгкого обучения малышей. Программа проверена методистами онлайн-школы</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvYWIvZmYvYWJmZjMzYWY4ZTBjZGUwMWE5YTRlNTI2MzU5YzFlNDc=" />
+  </programme>
+  <programme start="20261227222900 +0400" stop="20261227231100 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Пчелография</title>
+    <desc lang="ru">У самого синего моря жила-была девочка Рената. Она растила красивые, ароматные розы и дружила с Пчёлкой Жу-жу. Однажды Родители купили Ренате резиновый глобус, чтобы изучать географию…</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvMzYvYzYvMzZjNjIyNTg5YmExNGIzYTAxNjNhNTc1NzQ5MGEzYTY=" />
+  </programme>
+  <programme start="20261227231100 +0400" stop="20261228003300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим китайский с Цветняшками</title>
+    <desc lang="ru">Любимые персонажи теперь поют на китайском! Яркие развивающие видео созданы для лёгкого погружения малышей в новую языковую среду. Включайте официальные плейлисты и запоминайте первые слова в игровой форме!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvZjQvODQvZjQ4NDYwYjQwMWJkNjRjYTYzYjdhMzZmODJkMzc0Y2I=" />
+  </programme>
+  <programme start="20261228003300 +0400" stop="20261228015300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим кыргызский с Цветняшками</title>
+    <desc lang="ru">Любимые персонажи теперь поют на кыргызском! Яркие развивающие видео созданы для лёгкого погружения малышей в новую языковую среду. Пойте вместе с нами и запоминайте первые слова в игровой форме!</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNTEvM2UvNTEzZWNkOTIzNjZmNjU2NmViZTY4Zjk3MTFjODMzMTg=" />
+  </programme>
+  <programme start="20261228015300 +0400" stop="20261228031800 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим татарский с Цветняшками</title>
+    <desc lang="ru">Осваивать татарскую речь теперь можно в самом раннем возрасте! Полезная программа построена на запоминающихся куплетах. Ритмичные видео помогают детям легко улавливать правильное произношение и учиться в игровой форме</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvOTMvYzcvOTNjNzc0YTZjNjJiMDZhNDM2YWM3YTU5ZWJmODY4ZTE=" />
+  </programme>
+  <programme start="20261228031800 +0400" stop="20261228044300 +0400" channel="cvetnyashki.tv">
+    <title lang="ru">Учим якутский с Цветняшками</title>
+    <desc lang="ru">Осваивать якутскую речь теперь можно в самом раннем возрасте. Увлекательная программа построена на запоминающихся куплетах. Короткие развивающие видео помогают детям легко улавливать произношение и учиться в игровой форме</desc>
+    <icon src="https://kcell.server-img.lfstrm.tv/image/aHR0cHM6Ly9rY2VsbC5zZXJ2ZXItY21zLmxmc3RybS50di9hcmNoaXZlLWltZy9zdGF0aWMvbWVkaWEvNDMvNTQvNDM1NDJkYzc3OWUyOGFiOGI1ZDEwMDY4MWE1ZDBjOTI=" />
   </programme>
 </tv>
