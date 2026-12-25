@@ -1,0 +1,581 @@
+import requests, json, os, re
+import xml.etree.ElementTree as ET
+from bs4 import BeautifulSoup
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+
+TZ = ZoneInfo('Asia/Yerevan')
+# AntiFriz timezone is not declared in HTML. Verify against live TV.
+ANTI_TZ = ZoneInfo('Europe/Moscow')
+DAYS = 7
+TODAY = datetime.now(TZ).date()
+CHANNELS = {'1tv.am':'Առաջին Ալիք HD','armenia.tv':'Արմենիա TV HD','am3abr':'Առաջինի Լրատվական Ալիք HD','atv.am':'ATV Армения HD','fastsports':'Fast Sports HD','fastsports1':'Fast Sports 1 HD','fastsports2':'Fast Sports 2 HD','kentron.am':'Կենտրոն HD','norhayastan.am':'Նոր Հայաստան HD'}
+ANTI = {
+'freenews.am':('FreeNews HD','free-news-am-hd-orig'),
+'armnews24.am':('ArmNews24 HD','arm-news24-am-hd-orig'),
+'shantserial.am':('Shant Serial HD','shant-serial-am-hd'),
+'shantpremium.am':('Shant Premium HD','shant-premium-am-hd'),
+'atvfilmzone.am':('ATV Filmzone HD','atv-filmzone-am-hd-orig'),
+'armount.am':('Armount HD','armount-am-hd'),
+'shantmusic.am':('Shant Music HD','shant-music-am-hd'),
+'armmusic.am':('ArmMusic HD','arm-music-am-hd'),
+'velari.am':('Velari HD','velari-am-hd'),
+'21tv.am':('21TV HD','21tv-am-hd-orig'),
+'shantkids.am':('Shant Kids HD','shant-kids-am-hd'),
+}
+CHANNELS.update({k:v[0] for k,v in ANTI.items()})
+CHANNELS['artn.am'] = 'ARTN HD'
+CHANNELS['usarmenia.am'] = 'USArmenia'
+CHANNELS['armtoon.am'] = 'ArmToon TV'
+CHANNELS['5tv.am'] = 'Հինգերորդ Ալիք HD'
+CHANNELS['delta.am'] = 'Դելտա TV HD'
+CHANNELS['boon.am'] = 'Բուն TV HD'
+CHANNELS['tsayg.am'] = 'Ցայգ TV HD'
+CHANNELS['syunik.am'] = 'Սյունիք TV'
+CHANNELS['fortuna.am'] = 'Ֆորտունա TV HD'
+CHANNELS['ararat.am'] = 'Արարատ TV'
+CHANNELS['tavush.am'] = 'Տավուշ TV'
+CHANNELS['lori.am'] = 'Լոռի TV'
+CHANNELS['shoghakat.am'] = 'Շեմ'
+CHANNELS['h2.am'] = 'Հ2 HD'
+CHANNELS['shant.am'] = 'Շանթ TV HD'
+CHANNELS['shantgyumri.am'] = 'Շանթ Գյումրի'
+CHANNELS['yerkirmedia.am'] = 'Երկիր Մեդիա HD'
+CHANNELS['noyantapan.am'] = 'Նոյյան Տապան'
+CHANNELS['alphanews.am'] = 'AlphaNews HD'
+CHANNELS['geghama.am'] = 'Գեղամա TV'
+CHANNELS['abn.am'] = 'ABN HD'
+CHANNELS['5tvplus.am'] = 'Հինգերորդ ալիք Plus HD'
+CHANNELS['cineman.am'] = 'Կինոման HD'
+CHANNELS['bazmots.am'] = 'Բազմոց HD'
+CHANNELS['khaghaliq.am'] = 'ԽաղԱլիք HD'
+CHANNELS['atvtava.am'] = 'Թավա TV HD'
+CHANNELS['fitness.am'] = 'Ֆիթնես'
+CHANNELS['lifehack.am'] = 'Լայֆհաք TV HD'
+CHANNELS['haytv.am'] = 'Հայ TV'
+CHANNELS['muzzon.am'] = 'Մուզզոն'
+CHANNELS['armeniapremium.am'] = 'Armenia Premium HD'
+CHANNELS['haykino.am'] = 'Հայ Կինո TV'
+CHANNELS['jantv.am'] = 'Ջան TV'
+CHANNELS['sineman.am'] = 'Սինեման TV'
+CHANNELS['tuntunik.am'] = 'ՏունՏունիկ TV'
+CHANNELS['comedy.am'] = 'Քոմեդի TV'
+CHANNELS['1tvinternational.am'] = 'Առաջինի Միջազգային Ալիք HD'
+CHANNELS['1tvamerica.am'] = 'Առաջին Ալիք Ամերիկա HD'
+CHANNELS['cartoonito.hd'] = 'Cartoonito HD'
+CHANNELS['fashionbox.hd'] = 'FashionBox HD'
+CHANNELS['hgtv.hd'] = 'HGTV Home & Garden HD'
+CHANNELS['luxury.hd'] = 'Luxury HD'
+CHANNELS['cctv4.hd'] = 'CCTV-4 HD'
+CHANNELS['nano.hd'] = 'NANO HD'
+CHANNELS['songtvarmenia.hd'] = 'SongTV Armenia HD'
+CHANNELS['songtvrussia.hd'] = 'SongTV Russia HD'
+FAST = ('fastsports','fastsports1','fastsports2')
+session = requests.Session()
+session.headers.update({'User-Agent':'Mozilla/5.0','Accept-Language':'hy,ru,en'})
+
+def fix_encoding(text):
+    if not isinstance(text,str): return text
+    text=text.strip()
+    for _ in range(2):
+        if re.search(r'[\u0530-\u058F]',text): break
+        for enc in ('latin-1','cp1252','cp1251'):
+            try: candidate=text.encode(enc).decode('utf-8')
+            except UnicodeError: continue
+            if re.search(r'[\u0530-\u058F]',candidate) or (candidate!=text and any(c in candidate for c in 'ÔÕÖ')):
+                text=candidate; break
+        else: break
+    return text
+
+def get_page(url,params=None):
+    r=session.get(url,params=params,timeout=30); r.raise_for_status()
+    return BeautifulSoup(r.content.decode('utf-8-sig'),'html.parser')
+
+def unique(items): return sorted({p['start']:p for p in items}.values(),key=lambda p:p['start'])
+def calculate_stop(items):
+    items=unique(items); result=[]
+    for a,b in zip(items,items[1:]):
+        if timedelta(0)<b['start']-a['start']<=timedelta(hours=8): result.append(dict(a,stop=b['start']))
+    return result
+
+def get_first_channel():
+    items=[]
+    for i in range(-1,DAYS+1):
+        day=TODAY+timedelta(days=i)
+        try:
+            s=get_page('https://1tv.am/hy/schedule/'+day.strftime('%Y/%m/%d'),{'schedule':1})
+            schedule=json.loads(s.select_one('script[data-page="app"]').string)['props'].get('schedule') or {}
+            if schedule.get('date')!=str(day): continue
+            current=day; prev=None
+            for p in schedule.get('items',[]):
+                clock=datetime.strptime(p['time'],'%H:%M:%S').time()
+                if prev and clock<prev: current+=timedelta(days=1)
+                items.append(dict(start=datetime.combine(current,clock,TZ),title=p['title'],desc=p.get('description'),image=p.get('image'))); prev=clock
+        except Exception as e: print('1TV',day,e)
+    return calculate_stop(items)
+
+def get_mail_html(url):
+    items=[]
+    try:
+        for s in get_page(url).select('script[type="application/ld+json"]'):
+            try:
+                data=json.loads(s.string or '[]')
+                if isinstance(data,dict): data=data.get('@graph',[data])
+                for p in data:
+                    if not isinstance(p,dict) or p.get('@type')!='Event': continue
+                    a=datetime.fromisoformat(p['startDate']).astimezone(TZ); b=datetime.fromisoformat(p['endDate']).astimezone(TZ)
+                    if b>a: items.append(dict(start=a,stop=b,title=p['name'],desc=p.get('description')))
+            except Exception: continue
+    except Exception as e: print('Mail HTML',e)
+    return unique(items)
+
+def get_mail_channel(mid,name,city="erevan",region_id="1125"):
+    url=f'https://tv.mail.ru/{city}/channel/{mid}/'; items=[]
+    with requests.Session() as mail:
+        mail.headers.update({'User-Agent':'Mozilla/5.0','Accept-Language':'ru-RU,ru;q=0.9,en;q=0.7'})
+        try: mail.get(url,timeout=30).raise_for_status()
+        except Exception as e: print(name,e); return get_mail_html(url)
+        headers={'Origin':'https://tv.mail.ru','Referer':url,'X-Requested-With':'XMLHttpRequest','Accept':'application/json'}
+        for i in range(-1,DAYS):
+            day=TODAY+timedelta(days=i); fields={'region_id':(None,str(region_id)),'date':(None,str(day)),'channel_id':(None,str(mid))}
+            try:
+                r=mail.post('https://tv.mail.ru/ajax/service/channels/schedule/',headers=headers,files=fields,timeout=30)
+                if r.status_code==403:
+                    token=r.json().get('csrf_token')
+                    if not token: break
+                    headers['X-CSRF-TOKEN']=token
+                    r=mail.post('https://tv.mail.ru/ajax/service/channels/schedule/',headers=headers,files=fields,timeout=30)
+                if r.status_code in (401,403,429): print(name,r.status_code); break
+                r.raise_for_status(); r.encoding='utf-8'; count=0
+                for p in r.json().get('data',{}).get('events',[]):
+                    a=datetime.fromtimestamp(int(p['start_ts']),TZ); b=datetime.fromtimestamp(int(p['stop_ts']),TZ)
+                    if a.date() not in (day,day+timedelta(days=1)) or b<=a: continue
+                    items.append(dict(start=a,stop=b,title=p['name'])); count+=1
+                print(name,day,'Programmes:',count)
+            except Exception as e: print(name,day,e)
+    return unique(items) if items else get_mail_html(url)
+
+def get_news_channel(chn='am3abr', page='News'):
+    items=[]
+    try:
+        r=session.get('https://live.1tv.am/api/getplist.php',params={'ln':'en','chn':chn},headers={'Accept':'application/json','Referer':'https://live.1tv.am/watch/First%20Channel%20'+page},timeout=30)
+        r.raise_for_status(); r.encoding='utf-8'; data=r.json()
+        if data.get('status')!='OK': return []
+        for p in data.get('data',[]):
+            try:
+                title=p.get('name_armenian') or p.get('name') or p.get('name_russian')
+                if title: items.append(dict(start=datetime.fromtimestamp(int(p['utctime']),TZ),title=title,image=p.get('hdposterurl') or p.get('sdposterurl')))
+            except Exception as e: print(chn,'event',e)
+    except Exception as e: print(chn,e)
+    return calculate_stop(items)
+
+def flight(text):
+    chunks=[]; decoder=json.JSONDecoder()
+    for s in BeautifulSoup(text,'html.parser').find_all('script'):
+        t=s.string or s.get_text()
+        for m in re.finditer(r'self\.__next_f\.push\(',t):
+            try:
+                d,_=decoder.raw_decode(t[m.end():].lstrip())
+                if isinstance(d,list) and len(d)>1 and d[0]==1 and isinstance(d[1],str): chunks.append(d[1])
+            except Exception: continue
+    return ''.join(chunks)
+
+def values(text,key):
+    for m in re.finditer(r'"'+re.escape(key)+r'"\s*:\s*',text):
+        try: yield json.JSONDecoder().raw_decode(text[m.end():])[0]
+        except ValueError: continue
+
+def fast_events(events):
+    items=[]
+    for p in events:
+        try:
+            a=datetime.fromtimestamp(int(p['start'])/1000,TZ); b=datetime.fromtimestamp(int(p['end'])/1000,TZ); title=fix_encoding(str(p.get('title') or ''))
+            if title and b>a: items.append(dict(start=a,stop=b,title=title))
+        except Exception as e: print('Fast event',e)
+    return unique(items)
+
+def parse_fast(text,key):
+    result={k:[] for k in FAST}
+    for s in values(text,'schedule'):
+        if isinstance(s,dict) and isinstance(s.get('programs'),list): result[key].extend(fast_events(s['programs']))
+    for channels in values(text,'otherChannels'):
+        if not isinstance(channels,list): continue
+        for c in channels:
+            if not isinstance(c,dict): continue
+            k=(c.get('href') or '').rstrip('/').split('/')[-1]
+            if k in result and isinstance(c.get('programs'),list): result[k].extend(fast_events(c['programs']))
+    return {k:unique(v) for k,v in result.items()}
+
+def get_fast_channels():
+    result={k:[] for k in FAST}; end=datetime.combine(TODAY+timedelta(days=DAYS),datetime.min.time(),TZ)
+    for k in FAST:
+        if result[k] and max(p['stop'] for p in result[k])>=end: continue
+        url='https://fasttv.am/hy/fast-sports/'+k
+        for rsc in (False,True):
+            try:
+                r=session.get(url,params={'_rsc':'epg'} if rsc else None,headers={'RSC':'1','Accept':'text/x-component','Referer':url} if rsc else {'Accept':'text/html,application/xhtml+xml'},timeout=30)
+                r.raise_for_status(); text=r.content.decode('utf-8-sig')
+                data=parse_fast(flight(text),k) if not rsc else parse_fast(text,k)
+                if not any(data.values()): data=parse_fast(text,k) if not rsc else parse_fast(flight(text),k)
+                if any(data.values()):
+                    for key,v in data.items(): result[key]=unique(result[key]+v)
+                    break
+            except Exception as e: print(k,e)
+    return result
+
+def parse_antifriz(soup,day):
+    active=soup.select_one('ul.nav-pills a.active[href*="date="]')
+    if not active or active.get('href','').split('date=')[-1]!=str(day): return []
+    items=[]; current=day; previous=None
+    for row in soup.select('ul.list-group.mt-2 > li.list-group-item'):
+        clock=row.select_one('strong')
+        if not clock: continue
+        try: t=datetime.strptime(clock.get_text(strip=True),'%H:%M').time()
+        except ValueError: continue
+        if previous is not None and t<previous: current+=timedelta(days=1)
+        previous=t
+        desc=' '.join(p.get_text(' ',strip=True) for p in row.select('p')).strip()
+        clock.extract()
+        for p in row.select('p'): p.decompose()
+        title=' '.join(row.get_text(' ',strip=True).split())
+        if title: items.append(dict(start=datetime.combine(current,t,ANTI_TZ).astimezone(TZ),title=title,desc=desc))
+    return items
+
+def get_antifriz(slug):
+    items=[]; url='https://antifriz.tv/tv-guide/'+slug
+    for i in range(-1,DAYS+1):
+        day=TODAY+timedelta(days=i)
+        try:
+            r=session.get(url,params={'date':str(day)},timeout=20)
+            if r.status_code in (403,429): print('AntiFriz access limited',r.status_code); break
+            r.raise_for_status()
+            rows=parse_antifriz(BeautifulSoup(r.content.decode('utf-8-sig'),'html.parser'),day)
+            items.extend(rows); print(slug,day,'Programmes:',len(rows))
+        except Exception as e: print(slug,day,e)
+        finally:
+            import time; time.sleep(0.5)
+    return calculate_stop(items)
+
+def parse_5tv(soup, day):
+    heading = soup.select_one('.section_title')
+    months = ('January','February','March','April','May','June','July','August','September','October','November','December')
+    expected = f'{months[day.month-1]} {day.day}'
+    if not heading or heading.get_text(' ', strip=True).split(',')[0].strip() != expected:
+        return []
+    items = []; current = day; previous = None
+    for row in soup.select('ul.list_tv > li > a'):
+        clock = row.select_one('span.time_tv')
+        if not clock: continue
+        try: t = datetime.strptime(clock.get_text(strip=True), '%H:%M').time()
+        except ValueError: continue
+        if previous is not None and t < previous: current += timedelta(days=1)
+        previous = t
+        clock.extract()
+        title = ' '.join(row.get_text(' ', strip=True).split())
+        if title: items.append(dict(start=datetime.combine(current,t,TZ),title=title))
+    return items
+
+def get_5tv():
+    url = 'https://www.5tv.am/schedule.html'
+    items = []
+    for i in range(-1,DAYS+1):
+        day = TODAY + timedelta(days=i)
+        stamp = int(datetime.combine(day,datetime.min.time(),TZ).timestamp()*1000)
+        try:
+            r = session.post(url,data={'date':str(stamp),'action':'scheduleArchive'},headers={'X-Requested-With':'XMLHttpRequest','Referer':url,'Origin':'https://www.5tv.am'},timeout=30)
+            r.raise_for_status()
+            rows = parse_5tv(BeautifulSoup(r.content.decode('utf-8-sig'),'html.parser'),day)
+            items.extend(rows)
+            print('5 TV official',day,'Programmes:',len(rows))
+        except Exception as e: print('5 TV official',day,e)
+    return calculate_stop(items)
+
+DELTA_WEEKDAYS = ('MONDAY','TUESDAY','WEDNESDAY','THURSDAY','FRIDAY','SATURDAY','SUNDAY')
+DELTA_MONTHS = ('Հունվար','Փետրվար','Մարտ','Ապրիլ','Մայիս','Հունիս','Հուլիս','Օգոստոս','Սեպտեմբեր','Հոկտեմբեր','Նոյեմբեր','Դեկտեմբեր')
+
+def parse_delta(soup, day):
+    active = soup.select_one('.shedule_day_month.activeDay')
+    link = soup.select_one('.shedule_week_days a:has(.activeDay)')
+    expected = f'{DELTA_MONTHS[day.month-1]} {day.day}'
+    if not active or active.get_text(' ', strip=True).casefold() != expected.casefold():
+        return []
+    if not link or 'weekDay='+DELTA_WEEKDAYS[day.weekday()] not in link.get('href',''):
+        return []
+    items = []
+    for row in soup.select('tbody#b01 tr'):
+        cells = row.find_all('td', recursive=False)
+        if len(cells) != 2: continue
+        try: clock = datetime.strptime(cells[0].get_text(strip=True), '%H:%M').time()
+        except ValueError: continue
+        title = cells[1].get_text(' ', strip=True)
+        if title: items.append(dict(start=datetime.combine(day, clock, TZ), title=title))
+    return unique(items)
+
+def get_delta():
+    items = []
+    url = 'http://www.deltatv.am/programScheduled'
+    for i in range(-1, DAYS+1):
+        day = TODAY + timedelta(days=i)
+        try:
+            r = session.get(url, params={'channelName':'Դելտա-TV','weekDay':DELTA_WEEKDAYS[day.weekday()]}, timeout=25)
+            if r.status_code in (401,403,429):
+                print('Delta TV access limited', r.status_code); break
+            r.raise_for_status()
+            rows = parse_delta(BeautifulSoup(r.content.decode('utf-8-sig'),'html.parser'), day)
+            items.extend(rows)
+            print('Delta TV official', day, 'Programmes:', len(rows))
+        except Exception as e: print('Delta TV official', day, e)
+    return calculate_stop(items)
+
+def get_boon():
+    # AntiFriz lists Boon under the old Nor Hayastan name.
+    return get_antifriz('nor-hayastan-am-hd-orig')
+
+
+def parse_tsayg(soup):
+    items = []
+    for row in soup.select('.xw-day .show[data-s][data-e]'):
+        try:
+            start = datetime.fromtimestamp(int(row['data-s']), TZ)
+            stop = datetime.fromtimestamp(int(row['data-e']), TZ)
+            name = row.select_one('.show-b b')
+            title = name.get_text(' ', strip=True) if name else ''
+            desc = row.select_one('.xw-desc')
+            if title and title.casefold() not in {'ծրագիրը բացակայում է', 'программа отсутствует'} and stop > start:
+                items.append(dict(start=start, stop=stop, title=title,
+                                  desc=desc.get_text(' ', strip=True) if desc else None,
+                                  image=None))
+        except (ValueError, OverflowError, OSError) as e:
+            print('Tsayg event:', e)
+    return unique(items)
+
+
+def get_tvmost(slug):
+    items = []
+    for i in range(-1, DAYS):
+        day = TODAY + timedelta(days=i)
+        url = f'https://tvmost.net/tv/am/{slug}/programma/{day}/'
+        try:
+            soup = get_page(url)
+            rows = parse_tsayg(soup)
+            items.extend(rows)
+            print(slug, day, 'Programmes:', len(rows))
+        except Exception as e:
+            print(slug, day, e)
+    return unique(items)
+
+
+def load_old():
+    result={k:[] for k in CHANNELS}
+    if not os.path.exists('epg.xml'): return result
+    try:
+        for p in ET.parse('epg.xml').getroot().findall('programme'):
+            k=p.get('channel')
+            if k not in result: continue
+            a=datetime.strptime(p.get('start'),'%Y%m%d%H%M%S %z').astimezone(TZ); b=datetime.strptime(p.get('stop'),'%Y%m%d%H%M%S %z').astimezone(TZ)
+            icon=p.find('icon'); title=p.findtext('title') or ''; desc=p.findtext('desc')
+            if k in FAST: title=fix_encoding(title); desc=fix_encoding(desc)
+            result[k].append(dict(start=a,stop=b,title=title,desc=desc,image=icon.get('src') if icon is not None else None))
+    except Exception as e: print('Old EPG',e)
+    return result
+
+def parse_gisher(soup, today):
+    items = []
+    for tab in soup.select('.schedule-tab-content'):
+        match = next((re.fullmatch(r'schedule-day-(\d{2})-(\d{2})', c) for c in tab.get('class', []) if re.fullmatch(r'schedule-day-(\d{2})-(\d{2})', c)), None)
+        if not match: continue
+        day = next((today + timedelta(days=i) for i in range(-1, DAYS+1) if (today + timedelta(days=i)).strftime('%d-%m') == match.group(1)+'-'+match.group(2)), None)
+        if day is None: continue
+        current = day; previous = None
+        for row in tab.select('.tvcrgrd, dl.schedule-rows'):
+            clock = row.select_one('.tvcrgrt, .schedule-time'); name = row.select_one('.tvcrgra, dd .title')
+            if not clock or not name: continue
+            try: t = datetime.strptime(clock.get_text(strip=True), '%H:%M').time()
+            except ValueError: continue
+            if previous is not None and t < previous: current += timedelta(days=1)
+            previous = t
+            title = ' '.join(name.get_text().split())
+            if title: items.append(dict(start=datetime.combine(current,t,TZ), title=title))
+    return calculate_stop(items)
+
+
+def get_gisher(slug):
+    try:
+        soup = get_page('https://gisher.me/services/armtv.html', {'tv':slug, 'nlang':'am'})
+        items = parse_gisher(soup, TODAY)
+        print('Gisher', slug, 'Programmes:', len(items))
+        return items
+    except Exception as e:
+        print('Gisher', slug, e)
+        return []
+
+
+CARTOONITO_URL = 'https://programma-peredach.com/kanal_boomerang/'
+
+
+def parse_cartoonito(soup, day):
+    city = soup.select_one('#cityData .title')
+    if not city or city.get_text(strip=True) != 'Ереван':
+        raise ValueError('Cartoonito: expected Yerevan timezone')
+    active = soup.select_one('.weekNavItem.active .line2 .case1')
+    months = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря'.split()
+    if not active or active.get_text(' ', strip=True).lower() != f'{day.day} {months[day.month-1]}':
+        raise ValueError('Cartoonito: unexpected schedule date')
+    items = []; current = day; previous = None
+    for row in soup.select('.pItems .pItem.simple'):
+        clock = row.select_one('.time'); name = row.select_one('.title .primary')
+        if not clock or not name: continue
+        try: t = datetime.strptime(clock.get_text(strip=True), '%H:%M').time()
+        except ValueError: continue
+        if previous is not None and t < previous: current += timedelta(days=1)
+        previous = t
+        title = name.get_text(' ', strip=True).rstrip(':')
+        episode = row.select_one('.title .secondary')
+        if title:
+            items.append(dict(start=datetime.combine(current,t,TZ), title=title,
+                              desc=episode.get_text(' ', strip=True) if episode else None))
+    return items
+
+
+def get_cartoonito(url=CARTOONITO_URL, label="Cartoonito"):
+    items = []
+    try:
+        # Select Yerevan using the site's public city page and session cookies.
+        get_page('https://programma-peredach.com/erevan/')
+    except Exception as e:
+        print(label, 'city:', e)
+    for i in range(-1, DAYS+1):
+        day = TODAY + timedelta(days=i)
+        suffix = {-1:'na_vchera/', 0:'na_segodnya/', 1:'na_zavtra/'}.get(i, day.strftime('na_%d-%m-%Y/'))
+        try:
+            rows = parse_cartoonito(get_page(url + suffix), day)
+            items.extend(rows)
+            print(label, day, 'Programmes:', len(rows))
+        except Exception as e:
+            print(label, day, e)
+    return calculate_stop(items)
+
+
+FASHIONBOX_URL = 'https://programma-peredach.com/kanal_fashionbox-hd/'
+HGTV_URL = 'https://programma-peredach.com/kanal_hgtv/'
+
+ARTN_URL = 'https://www.ontvtonight.com/guide/listings/channel/3651659075/artn-tv.html'
+# Provisional source timezone: verify against live ARTN broadcast.
+ARTN_TZ = ZoneInfo('America/Los_Angeles')
+
+def parse_artn(soup, day):
+    selected = soup.select_one('#dateselected option[selected]')
+    if not selected or selected.get('value') != str(day):
+        return []
+    items = []
+    for row in soup.select('#channel-schedule tbody tr'):
+        clock = row.select_one('.ott-channel-time')
+        name = row.select_one('.ott-channel-show__title')
+        if not clock or not name: continue
+        try:
+            t = datetime.strptime(clock.get_text(strip=True).upper(), '%I:%M %p').time()
+        except ValueError: continue
+        title = name.get_text(' ', strip=True)
+        meta = row.select_one('.ott-channel-show__meta')
+        if title:
+            items.append(dict(start=datetime.combine(day, t, ARTN_TZ).astimezone(TZ), title=title, desc=meta.get_text(' ', strip=True) if meta else None))
+    return unique(items)
+
+def get_artn():
+    items = []
+    for i in range(-1, DAYS+1):
+        day = TODAY + timedelta(days=i)
+        try:
+            rows = parse_artn(get_page(ARTN_URL, {'dt': str(day)}), day)
+            items.extend(rows)
+            print('ARTN', day, 'Programmes:', len(rows))
+        except Exception as e:
+            print('ARTN', day, e)
+    return calculate_stop(items)
+
+def main():
+    old=load_old(); tv=ET.Element('tv',{'generator-info-name':'Armenia EPG'})
+    for k,name in CHANNELS.items(): ET.SubElement(ET.SubElement(tv,'channel',{'id':k}),'display-name').text=name
+    sources={'1tv.am':get_first_channel(),'armenia.tv':get_gisher('armenia'),'am3abr':get_news_channel(),'atv.am':get_mail_channel('2944','ATV'),'kentron.am':get_mail_channel('2788','Kentron'),'norhayastan.am':get_mail_channel('2862','Նոր Հայաստան HD')}
+    sources['artn.am'] = get_artn()
+    sources['usarmenia.am'] = get_mail_channel('2943','USArmenia')
+    sources['1tvinternational.am'] = get_news_channel('am2abr', 'International')
+    sources['1tvamerica.am'] = get_news_channel('am4abr', 'America')
+    sources.update(get_fast_channels())
+    sources['5tv.am'] = get_5tv()
+    sources['delta.am'] = get_delta()
+    sources['boon.am'] = get_boon()
+    sources['tsayg.am'] = get_tvmost('tsayg')
+    sources['syunik.am'] = get_tvmost('syunik-tv')
+    sources['fortuna.am'] = get_tvmost('fortuna-tv')
+    sources['ararat.am'] = get_tvmost('ararat-tv')
+    sources['tavush.am'] = get_tvmost('tavush-tv')
+    sources['lori.am'] = get_tvmost('lori-tv')
+    sources['shoghakat.am'] = get_gisher('shoghakat-tv')
+    sources['h2.am'] = get_tvmost('h2')
+    sources['shant.am'] = get_tvmost('shant')
+    sources['shantgyumri.am'] = get_tvmost('shant-gyumri')
+    sources['yerkirmedia.am'] = get_tvmost('yerkir-media')
+    sources['noyantapan.am'] = get_tvmost('noyan-tapan')
+    sources['alphanews.am'] = get_tvmost('alpha-news')
+    sources['geghama.am'] = get_tvmost('geghama-tv')
+    sources['abn.am'] = get_tvmost('abn')
+    sources['5tvplus.am'] = get_gisher('5tv-plus')
+    sources['cineman.am'] = get_tvmost('kinoman')
+    sources['bazmots.am'] = get_tvmost('bazmots')
+    sources['khaghaliq.am'] = get_tvmost('khaghaliq')
+    sources['atvtava.am'] = get_tvmost('tava-tv')
+    sources['fitness.am'] = get_tvmost('fitness')
+    sources['lifehack.am'] = get_tvmost('lifehack')
+    sources['haytv.am'] = get_tvmost('hay-tv')
+    sources['muzzon.am'] = get_tvmost('muzzon')
+    sources['armeniapremium.am'] = get_tvmost('armenia-premium')
+    sources['haykino.am'] = get_tvmost('hay-kino')
+    sources['jantv.am'] = get_tvmost('jan-tv')
+    sources['sineman.am'] = get_tvmost('sineman')
+    sources['tuntunik.am'] = get_tvmost('tuntunik')
+    sources['comedy.am'] = get_tvmost('komedi')
+    sources['armtoon.am'] = get_gisher('armtoon')
+    sources['cartoonito.hd'] = get_cartoonito()
+    sources['fashionbox.hd'] = get_cartoonito(FASHIONBOX_URL, 'FashionBox')
+    sources['hgtv.hd'] = get_cartoonito(HGTV_URL, 'HGTV')
+    sources['luxury.hd'] = get_mail_channel('2860', 'Luxury HD')
+    sources['cctv4.hd'] = get_mail_channel('2202', 'CCTV-4 HD', 'moskva', '70')
+    sources['nano.hd'] = get_mail_channel('2396', 'NANO HD')
+    sources['songtvarmenia.hd'] = get_mail_channel('2026', 'SongTV Armenia HD')
+    sources['songtvrussia.hd'] = get_mail_channel('2486', 'SongTV Russia HD')
+    for k,(_,slug) in ANTI.items(): sources[k]=get_antifriz(slug)
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'cartoonito.hd'), 'url').text = CARTOONITO_URL + 'na_segodnya/'
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'fashionbox.hd'), 'url').text = FASHIONBOX_URL + 'na_segodnya/'
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'hgtv.hd'), 'url').text = HGTV_URL + 'na_segodnya/'
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'artn.am'), 'url').text = ARTN_URL
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'luxury.hd'), 'url').text = 'https://tv.mail.ru/erevan/channel/2860/'
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'cctv4.hd'), 'url').text = 'https://tv.mail.ru/moskva/channel/2202/'
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'nano.hd'), 'url').text = 'https://tv.mail.ru/erevan/channel/2396/'
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'songtvarmenia.hd'), 'url').text = 'https://tv.mail.ru/erevan/channel/2026/'
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'songtvrussia.hd'), 'url').text = 'https://tv.mail.ru/erevan/channel/2486/'
+    begin=datetime.combine(TODAY,datetime.min.time(),TZ); end=begin+timedelta(days=DAYS); total=0
+    for k in CHANNELS:
+        fresh=sources.get(k,[]); items=list(fresh)
+        for p in old[k]:
+            if p['stop']>begin and not any(p['start']<n['stop'] and p['stop']>n['start'] for n in fresh): items.append(p)
+        count=0; days=set()
+        for p in unique(items):
+            a,b=p['start'],p['stop']; title=fix_encoding(p['title']) if k in FAST else p['title']
+            if b<=begin or a>=end or b<=a or not title: continue
+            node=ET.SubElement(tv,'programme',{'start':a.strftime('%Y%m%d%H%M%S %z'),'stop':b.strftime('%Y%m%d%H%M%S %z'),'channel':k})
+            lang='hy' if re.search(r'[\u0530-\u058F]',title) else 'ru' if re.search(r'[А-Яа-яЁё]',title) else 'en'
+            ET.SubElement(node,'title',{'lang':lang}).text=title
+            if p.get('desc'): ET.SubElement(node,'desc',{'lang':lang}).text=p['desc']
+            if p.get('image'): ET.SubElement(node,'icon',{'src':p['image']})
+            day=max(a,begin).date(); last=(min(b,end)-timedelta(seconds=1)).date()
+            while day<=last: days.add(day); day+=timedelta(days=1)
+            count+=1
+        print(k,'Programmes:',count,'Available days:',', '.join(map(str,sorted(days))))
+        if not count: print('WARNING: No programmes for',k)
+        total+=count
+    if not total: raise RuntimeError('No programmes; old EPG preserved')
+    ET.indent(tv,space='  '); ET.ElementTree(tv).write('epg.xml.tmp',encoding='utf-8',xml_declaration=True); ET.parse('epg.xml.tmp'); os.replace('epg.xml.tmp','epg.xml')
+    print('XML encoding: UTF-8'); print('Total channels:',len(CHANNELS)); print('Total programmes:',total); print('EPG successfully generated')
+
+if __name__=='__main__': main()
