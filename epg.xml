@@ -19692,7 +19692,7 @@
   </programme>
   <programme start="20261226000000 +0400" stop="20261226010000 +0400" channel="1tvinternational.am">
     <title lang="hy">Հարցազրույց Աննա Դանիելյանի հետ</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798233813" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798234716" />
   </programme>
   <programme start="20261226010000 +0400" stop="20261226020000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
@@ -19809,6 +19809,10 @@
   <programme start="20261226112500 +0400" stop="20261226121000 +0400" channel="1tvamerica.am">
     <title lang="en">TV Series</title>
     <icon src="https://1tv.am/images/program/1/238/530x300serial.jpeg" />
+  </programme>
+  <programme start="20261226121000 +0400" stop="20261226133500 +0400" channel="1tvamerica.am">
+    <title lang="en">Parent Meeting</title>
+    <icon src="https://1tv.am/storage/tv-programs/26/09/18/VOIgQTtJXRSonthb.webp" />
   </programme>
   <programme start="20261226000000 +0400" stop="20261226003000 +0400" channel="luxury.hd">
     <title lang="ru">Азия люкс</title>
