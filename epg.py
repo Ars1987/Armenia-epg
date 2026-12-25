@@ -70,6 +70,7 @@ CHANNELS['cctv4.hd'] = 'CCTV-4 HD'
 CHANNELS['nano.hd'] = 'NANO HD'
 CHANNELS['songtvarmenia.hd'] = 'SongTV Armenia HD'
 CHANNELS['songtvrussia.hd'] = 'SongTV Russia HD'
+CHANNELS['cvetnyashki.tv'] = 'Цветняшки ТВ HD'
 FAST = ('fastsports','fastsports1','fastsports2')
 session = requests.Session()
 session.headers.update({'User-Agent':'Mozilla/5.0','Accept-Language':'hy,ru,en'})
@@ -493,6 +494,58 @@ def get_artn():
             print('ARTN', day, e)
     return calculate_stop(items)
 
+MOBI_API = 'https://kcell.server-api.lfstrm.tv/epg/v2/schedules/000009742/'
+MOBI_URL = 'https://mobikino.kz/channels/6b059d54b4a69b71e880cf6f/program'
+
+def parse_mobikino(data):
+    items = []
+    for page in data.get('pagesWithEvents', []):
+        for event in page.get('events', []):
+            try:
+                a = datetime.fromisoformat(event['scheduledFor']['begin'].replace('Z', '+00:00')).astimezone(TZ)
+                b = datetime.fromisoformat(event['scheduledFor']['end'].replace('Z', '+00:00')).astimezone(TZ)
+                title = event['title'].strip()
+                if title and b > a:
+                    items.append(dict(start=a, stop=b, title=title, desc=event.get('eventDescriptionMedium'), image=event.get('logoUrl')))
+            except (KeyError, ValueError, TypeError, AttributeError):
+                continue
+    return unique(items)
+
+def get_mobikino():
+    items = []
+    begin = datetime.combine(TODAY, datetime.min.time(), TZ)
+    end = begin + timedelta(days=DAYS)
+    params = {'app.version':'3.9.13', 'app.hash':'1ff0e3a4', 'app.buildDate':'1777986982000', 'app.id':'sequoia', 'app.buildType':'portal', 'app.whitelabel':'kcell', 'app.hostname':'', 'app.env':'', 'device.type':'pc', 'device.brand':'pc', 'device.model':'none', 'device.drm':'wvm'}
+    try:
+        with requests.Session() as s:
+            s.headers.update({'User-Agent':'Mozilla/5.0', 'Accept':'application/json', 'Origin':'https://mobikino.kz', 'Referer':MOBI_URL})
+            r = s.get(MOBI_API+'index', params=params, timeout=30)
+            r.raise_for_status()
+            pages = []
+            for p in r.json().get('pages', []):
+                a = datetime.fromisoformat(p['coveredInterval']['begin'].replace('Z','+00:00'))
+                b = datetime.fromisoformat(p['coveredInterval']['end'].replace('Z','+00:00'))
+                if b > begin and a < end:
+                    pages.append(p['pageId'])
+            covered = set()
+            for pid in pages:
+                if pid in covered: continue
+                try:
+                    r = s.get(MOBI_API+'spread', params=dict(params, centralPageId=pid), timeout=30)
+                    if r.status_code in (401,403,429):
+                        print('MobiKino HTTP', r.status_code); break
+                    r.raise_for_status()
+                    data = r.json()
+                    items.extend(parse_mobikino(data))
+                    covered.update(p['pageId'] for p in data.get('pagesWithEvents', []) if 'pageId' in p)
+                except Exception as e:
+                    print('MobiKino', pid, e)
+    except Exception as e:
+        print('MobiKino index:', e)
+    result = unique(items)
+    print('MobiKino Programmes:', len(result))
+    return result
+
 def main():
     old=load_old(); tv=ET.Element('tv',{'generator-info-name':'Armenia EPG'})
     for k,name in CHANNELS.items(): ET.SubElement(ET.SubElement(tv,'channel',{'id':k}),'display-name').text=name
@@ -544,6 +597,7 @@ def main():
     sources['nano.hd'] = get_mail_channel('2396', 'NANO HD')
     sources['songtvarmenia.hd'] = get_mail_channel('2026', 'SongTV Armenia HD')
     sources['songtvrussia.hd'] = get_mail_channel('2486', 'SongTV Russia HD')
+    sources['cvetnyashki.tv'] = get_mobikino()
     for k,(_,slug) in ANTI.items(): sources[k]=get_antifriz(slug)
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'cartoonito.hd'), 'url').text = CARTOONITO_URL + 'na_segodnya/'
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'fashionbox.hd'), 'url').text = FASHIONBOX_URL + 'na_segodnya/'
@@ -554,6 +608,7 @@ def main():
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'nano.hd'), 'url').text = 'https://tv.mail.ru/erevan/channel/2396/'
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'songtvarmenia.hd'), 'url').text = 'https://tv.mail.ru/erevan/channel/2026/'
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'songtvrussia.hd'), 'url').text = 'https://tv.mail.ru/erevan/channel/2486/'
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'cvetnyashki.tv'), 'url').text = MOBI_URL
     begin=datetime.combine(TODAY,datetime.min.time(),TZ); end=begin+timedelta(days=DAYS); total=0
     for k in CHANNELS:
         fresh=sources.get(k,[]); items=list(fresh)
