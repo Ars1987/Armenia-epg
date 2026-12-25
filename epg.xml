@@ -1522,6 +1522,10 @@
     <title lang="hy">Լուրեր</title>
     <icon src="https://1tv.am/images/program/1/204/274x300.jpeg" />
   </programme>
+  <programme start="20261226122000 +0400" stop="20261226130000 +0400" channel="am3abr">
+    <title lang="hy">Լուրեր հավելված</title>
+    <icon src="https://1tv.am/images/program/1/471/1.jpeg" />
+  </programme>
   <programme start="20261226000000 +0400" stop="20261226000300 +0400" channel="atv.am">
     <title lang="hy">Օրհներգ</title>
   </programme>
@@ -4730,6 +4734,141 @@
     <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
   </programme>
   <programme start="20261231000000 +0400" stop="20261231003000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231003000 +0400" stop="20261231010000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231010000 +0400" stop="20261231013000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231013000 +0400" stop="20261231020000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231020000 +0400" stop="20261231023000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231023000 +0400" stop="20261231030000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231030000 +0400" stop="20261231033000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231033000 +0400" stop="20261231040000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231040000 +0400" stop="20261231043000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231043000 +0400" stop="20261231050000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231050000 +0400" stop="20261231053000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231053000 +0400" stop="20261231060000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231060000 +0400" stop="20261231063000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231063000 +0400" stop="20261231070000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231070000 +0400" stop="20261231073000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231073000 +0400" stop="20261231080000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231080000 +0400" stop="20261231083000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231083000 +0400" stop="20261231090000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231090000 +0400" stop="20261231093000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231093000 +0400" stop="20261231100000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231100000 +0400" stop="20261231103000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231103000 +0400" stop="20261231110000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231110000 +0400" stop="20261231113000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231113000 +0400" stop="20261231120000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231120000 +0400" stop="20261231123000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231123000 +0400" stop="20261231130000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231130000 +0400" stop="20261231133000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231133000 +0400" stop="20261231140000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231140000 +0400" stop="20261231143000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231143000 +0400" stop="20261231150000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231150000 +0400" stop="20261231153000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231153000 +0400" stop="20261231160000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231160000 +0400" stop="20261231163000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231163000 +0400" stop="20261231170000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231170000 +0400" stop="20261231173000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231173000 +0400" stop="20261231180000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231180000 +0400" stop="20261231183000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231183000 +0400" stop="20261231190000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231190000 +0400" stop="20261231200000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231200000 +0400" stop="20261231203000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231203000 +0400" stop="20261231210000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231210000 +0400" stop="20261231213000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231213000 +0400" stop="20261231220000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231220000 +0400" stop="20261231223000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231223000 +0400" stop="20261231230000 +0400" channel="armnews24.am">
+    <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
+  </programme>
+  <programme start="20261231230000 +0400" stop="20261231233000 +0400" channel="armnews24.am">
     <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
   </programme>
   <programme start="20261225232000 +0400" stop="20261226000500 +0400" channel="shantserial.am">
@@ -19545,11 +19684,11 @@
   </programme>
   <programme start="20261226000000 +0400" stop="20261226010000 +0400" channel="1tvinternational.am">
     <title lang="hy">Հարցազրույց Աննա Դանիելյանի հետ</title>
-    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-en.png" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798233084" />
   </programme>
   <programme start="20261226010000 +0400" stop="20261226020000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
+    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-en.png" />
   </programme>
   <programme start="20261226020000 +0400" stop="20261226030000 +0400" channel="1tvinternational.am">
     <title lang="hy">Մերոնք</title>
@@ -19584,6 +19723,10 @@
     <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
   </programme>
   <programme start="20261226100000 +0400" stop="20261226110000 +0400" channel="1tvinternational.am">
+    <title lang="en">Program</title>
+    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
+  </programme>
+  <programme start="20261226110000 +0400" stop="20261226120000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
     <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
   </programme>
