@@ -19692,7 +19692,7 @@
   </programme>
   <programme start="20261226000000 +0400" stop="20261226010000 +0400" channel="1tvinternational.am">
     <title lang="hy">Հարցազրույց Աննա Դանիելյանի հետ</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798234716" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798235267" />
   </programme>
   <programme start="20261226010000 +0400" stop="20261226020000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
@@ -19813,6 +19813,496 @@
   <programme start="20261226121000 +0400" stop="20261226133500 +0400" channel="1tvamerica.am">
     <title lang="en">Parent Meeting</title>
     <icon src="https://1tv.am/storage/tv-programs/26/09/18/VOIgQTtJXRSonthb.webp" />
+  </programme>
+  <programme start="20261225234500 +0400" stop="20261226004500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Гризли и лемминги</title>
+    <desc lang="ru">"Сотовый медведь", "Медведь юрского периода" и 4 др.</desc>
+  </programme>
+  <programme start="20261226004500 +0400" stop="20261226014000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бэтвилс</title>
+    <desc lang="ru">31 и др. серии</desc>
+  </programme>
+  <programme start="20261226014000 +0400" stop="20261226015000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бригада Багза Банни</title>
+    <desc lang="ru">38 серия</desc>
+  </programme>
+  <programme start="20261226015000 +0400" stop="20261226023000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бригада Багза Банни</title>
+    <desc lang="ru">39 и др. серии</desc>
+  </programme>
+  <programme start="20261226023000 +0400" stop="20261226024000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бригада Багза Банни: Надевай каску!</title>
+    <desc lang="ru">(Лунный новый год)</desc>
+  </programme>
+  <programme start="20261226024000 +0400" stop="20261226033500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Супертележка", "Сорока" и 2 др.</desc>
+  </programme>
+  <programme start="20261226033500 +0400" stop="20261226054000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Гризли и лемминги</title>
+    <desc lang="ru">"Лучший друг медведя", "Супербратан Гриззи" и 13 др.</desc>
+  </programme>
+  <programme start="20261226054000 +0400" stop="20261226055000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Радиоуправляемый хаос", "Царапа пора кормить"</desc>
+  </programme>
+  <programme start="20261226055000 +0400" stop="20261226063000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Царапа пора кормить", "Мнимый пациент" и 1 др.</desc>
+  </programme>
+  <programme start="20261226063000 +0400" stop="20261226063500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Лампуть</title>
+    <desc lang="ru">Свидание</desc>
+  </programme>
+  <programme start="20261226063500 +0400" stop="20261226074000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Кротик</title>
+    <desc lang="ru">"Научный конкурс", "Взаперти" и 3 др.</desc>
+  </programme>
+  <programme start="20261226074000 +0400" stop="20261226075000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бригада Багза Банни: Надевай каску!</title>
+    <desc lang="ru">(Игра в прятки)</desc>
+  </programme>
+  <programme start="20261226075000 +0400" stop="20261226090500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Маш-Маш и Машики</title>
+    <desc lang="ru">"Истинные цвета Чантерель", "Спасение Дерева Забав" и 3 др.</desc>
+  </programme>
+  <programme start="20261226090500 +0400" stop="20261226093000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Шоу Тома и Джерри</title>
+    <desc lang="ru">Том в цирке / Потерялся / Домашний монстр</desc>
+  </programme>
+  <programme start="20261226093000 +0400" stop="20261226100000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Картеры</title>
+    <desc lang="ru">"Истинные цвета", "Эш и вулкан"</desc>
+  </programme>
+  <programme start="20261226100000 +0400" stop="20261226102500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бэтвилс</title>
+    <desc lang="ru">23–24 серии</desc>
+  </programme>
+  <programme start="20261226102500 +0400" stop="20261226105000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Ранчо динозавров: Исследователи острова</title>
+    <desc lang="ru">23–24 серии</desc>
+  </programme>
+  <programme start="20261226105000 +0400" stop="20261226110000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Том и Джерри Гокко</title>
+    <desc lang="ru">Рыбная тарелка / В кинотеатре / Кофейня</desc>
+  </programme>
+  <programme start="20261226110000 +0400" stop="20261226161500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Автомобильные войны", "Свадьба" и 21 др.</desc>
+  </programme>
+  <programme start="20261226161500 +0400" stop="20261226163000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Суперпес Крипто спешит на помощь</title>
+    <desc lang="ru">1 серия</desc>
+  </programme>
+  <programme start="20261226163000 +0400" stop="20261226170000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Картеры</title>
+    <desc lang="ru">"Застывшие от страха", "Лицензия на картинг"</desc>
+  </programme>
+  <programme start="20261226170000 +0400" stop="20261226172000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бэтвилс</title>
+    <desc lang="ru">"Если ты джет", "Погоняем вместе"</desc>
+  </programme>
+  <programme start="20261226172000 +0400" stop="20261226173000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Знакомьтесь: Бэтвилс</title>
+    <desc lang="ru">Рок-н-Робин</desc>
+  </programme>
+  <programme start="20261226173000 +0400" stop="20261226182000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Спокойно, Скуби-Ду</title>
+    <desc lang="ru">"Не мерзни, Скуби-Ду!", "Загадка 101"</desc>
+  </programme>
+  <programme start="20261226182000 +0400" stop="20261226183000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Лампуть</title>
+    <desc lang="ru">Перемотка времени</desc>
+  </programme>
+  <programme start="20261226183000 +0400" stop="20261226185500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Гризли и лемминги</title>
+    <desc lang="ru">"Медведь на Хэллоуин", "Чистый мишка" и 1 др.</desc>
+  </programme>
+  <programme start="20261226185500 +0400" stop="20261226192500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бен 10</title>
+    <desc lang="ru">"Зинго везде", "Главы семьи"</desc>
+  </programme>
+  <programme start="20261226192500 +0400" stop="20261226195500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Ранчо динозавров: Исследователи острова</title>
+    <desc lang="ru">25–26 серии</desc>
+  </programme>
+  <programme start="20261226195500 +0400" stop="20261226205000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Весенняя уборка", "Мнимый пациент" и 2 др.</desc>
+  </programme>
+  <programme start="20261226205000 +0400" stop="20261226212000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Малыши лемминги</title>
+    <desc lang="ru">"Опасный боулинг", "12 серия" и 1 др.</desc>
+  </programme>
+  <programme start="20261226212000 +0400" stop="20261226215000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Новые Луни Тюнз</title>
+    <desc lang="ru">29, 30, 31 серии</desc>
+  </programme>
+  <programme start="20261226215000 +0400" stop="20261226224500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Спокойно, Скуби-Ду</title>
+    <desc lang="ru">"Скряга Ду", "Не пойман — не вор"</desc>
+  </programme>
+  <programme start="20261226224500 +0400" stop="20261226231500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Бин и благотворительность", "Бина на бис"</desc>
+  </programme>
+  <programme start="20261226231500 +0400" stop="20261226234500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Шоу Тома и Джерри</title>
+    <desc lang="ru">"Ломать — не строить", "Лорд Спайк" и 1 др.</desc>
+  </programme>
+  <programme start="20261226234500 +0400" stop="20261227004500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Гризли и лемминги</title>
+    <desc lang="ru">"Вечеринка с попкорном", "Танцы с медведями" и 4 др.</desc>
+  </programme>
+  <programme start="20261227004500 +0400" stop="20261227014000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бэтвилс</title>
+    <desc lang="ru">"Команда Беста", "Мо один дома" и 2 др.</desc>
+  </programme>
+  <programme start="20261227014000 +0400" stop="20261227023000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бригада Багза Банни</title>
+    <desc lang="ru">"Морока с мороженым", "Гонка за гоночный трек" и 2 др.</desc>
+  </programme>
+  <programme start="20261227023000 +0400" stop="20261227024000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Том и Джерри</title>
+    <desc lang="ru">Ледяной рай</desc>
+  </programme>
+  <programme start="20261227024000 +0400" stop="20261227033500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">31 и др. серии</desc>
+  </programme>
+  <programme start="20261227033500 +0400" stop="20261227054000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Гризли и лемминги</title>
+    <desc lang="ru">"Мелодия леммингов", "Медведь на ветру" и 13 др.</desc>
+  </programme>
+  <programme start="20261227054000 +0400" stop="20261227055000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Сюрприз для Ирмы", "Любительская съемка"</desc>
+  </programme>
+  <programme start="20261227055000 +0400" stop="20261227063000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Любительская съемка", "Мелкий нарушитель" и 1 др.</desc>
+  </programme>
+  <programme start="20261227063000 +0400" stop="20261227064000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Лампуть</title>
+    <desc lang="ru">Награда</desc>
+  </programme>
+  <programme start="20261227064000 +0400" stop="20261227075000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Кротик</title>
+    <desc lang="ru">"Неудачный день Точки", "Моя нора — твоя нора" и 3 др.</desc>
+  </programme>
+  <programme start="20261227075000 +0400" stop="20261227090500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Маш-Маш и Машики</title>
+    <desc lang="ru">"О, мой компост!", "Улитки навсегда" и 3 др.</desc>
+  </programme>
+  <programme start="20261227090500 +0400" stop="20261227093000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Шоу Тома и Джерри</title>
+    <desc lang="ru">"Том в цирке / Потерялся / Домашний монстр", "С днем рождения / Большое приключение / Дракон на Рождество"</desc>
+  </programme>
+  <programme start="20261227093000 +0400" stop="20261227100000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Картеры</title>
+    <desc lang="ru">"Застывшие от страха", "Лицензия на картинг"</desc>
+  </programme>
+  <programme start="20261227100000 +0400" stop="20261227102500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бэтвилс</title>
+    <desc lang="ru">"Партнер познается в беде", "Апгрейд Бама"</desc>
+  </programme>
+  <programme start="20261227102500 +0400" stop="20261227104500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Ранчо динозавров: Исследователи острова</title>
+    <desc lang="ru">25–26 серии</desc>
+  </programme>
+  <programme start="20261227104500 +0400" stop="20261227110000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Том и Джерри</title>
+    <desc lang="ru">Положись на Мерли</desc>
+  </programme>
+  <programme start="20261225230000 +0400" stop="20261226003000 +0400" channel="fashionbox.hd">
+    <title lang="en">New York fashion week</title>
+    <desc lang="en">17, 201918 серии</desc>
+  </programme>
+  <programme start="20261226003000 +0400" stop="20261226013000 +0400" channel="fashionbox.hd">
+    <title lang="en">World of Celebrities</title>
+    <desc lang="en">29–30 серии</desc>
+  </programme>
+  <programme start="20261226013000 +0400" stop="20261226020000 +0400" channel="fashionbox.hd">
+    <title lang="en">Swim week</title>
+    <desc lang="en">17 серия</desc>
+  </programme>
+  <programme start="20261226020000 +0400" stop="20261226023000 +0400" channel="fashionbox.hd">
+    <title lang="en">Swim week</title>
+    <desc lang="en">18 серия</desc>
+  </programme>
+  <programme start="20261226023000 +0400" stop="20261226033000 +0400" channel="fashionbox.hd">
+    <title lang="en">World of Luxury</title>
+    <desc lang="en">39–40 серии</desc>
+  </programme>
+  <programme start="20261226033000 +0400" stop="20261226043000 +0400" channel="fashionbox.hd">
+    <title lang="en">Ready to Wear</title>
+    <desc lang="en">2018 весна-лето</desc>
+  </programme>
+  <programme start="20261226043000 +0400" stop="20261226050000 +0400" channel="fashionbox.hd">
+    <title lang="ru">Майами Осень 2021</title>
+    <desc lang="ru">6 серия</desc>
+  </programme>
+  <programme start="20261226050000 +0400" stop="20261226060000 +0400" channel="fashionbox.hd">
+    <title lang="en">Homme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226060000 +0400" stop="20261226070000 +0400" channel="fashionbox.hd">
+    <title lang="en">Femme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226070000 +0400" stop="20261226080000 +0400" channel="fashionbox.hd">
+    <title lang="en">Cities</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261226080000 +0400" stop="20261226090000 +0400" channel="fashionbox.hd">
+    <title lang="en">Look</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226090000 +0400" stop="20261226100000 +0400" channel="fashionbox.hd">
+    <title lang="en">Homme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226100000 +0400" stop="20261226110000 +0400" channel="fashionbox.hd">
+    <title lang="en">Femme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226110000 +0400" stop="20261226120000 +0400" channel="fashionbox.hd">
+    <title lang="en">Cities</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261226120000 +0400" stop="20261226130000 +0400" channel="fashionbox.hd">
+    <title lang="en">Look</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226130000 +0400" stop="20261226140000 +0400" channel="fashionbox.hd">
+    <title lang="en">Cities</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261226140000 +0400" stop="20261226150000 +0400" channel="fashionbox.hd">
+    <title lang="en">Look</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226150000 +0400" stop="20261226160000 +0400" channel="fashionbox.hd">
+    <title lang="en">Homme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226160000 +0400" stop="20261226170000 +0400" channel="fashionbox.hd">
+    <title lang="en">Femme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226170000 +0400" stop="20261226180000 +0400" channel="fashionbox.hd">
+    <title lang="en">Cities</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261226180000 +0400" stop="20261226190000 +0400" channel="fashionbox.hd">
+    <title lang="en">Look</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226190000 +0400" stop="20261226200000 +0400" channel="fashionbox.hd">
+    <title lang="en">Cities</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261226200000 +0400" stop="20261226210000 +0400" channel="fashionbox.hd">
+    <title lang="en">Couture</title>
+  </programme>
+  <programme start="20261226210000 +0400" stop="20261226224000 +0400" channel="fashionbox.hd">
+    <title lang="en">Here comes the bride</title>
+    <desc lang="en">"Тейя", "1 серия" и 1 др.</desc>
+  </programme>
+  <programme start="20261226224000 +0400" stop="20261226230000 +0400" channel="fashionbox.hd">
+    <title lang="en">The hollywood glow</title>
+    <desc lang="en">5 серия</desc>
+  </programme>
+  <programme start="20261226230000 +0400" stop="20261226233000 +0400" channel="fashionbox.hd">
+    <title lang="en">World of fashion</title>
+    <desc lang="en">35 серия</desc>
+  </programme>
+  <programme start="20261226233000 +0400" stop="20261227003000 +0400" channel="fashionbox.hd">
+    <title lang="en">New York fashion week</title>
+    <desc lang="en">"Весна-лето 2019: 19 часть", "Весна/Лето 2019"</desc>
+  </programme>
+  <programme start="20261227003000 +0400" stop="20261227013000 +0400" channel="fashionbox.hd">
+    <title lang="en">World of Celebrities</title>
+    <desc lang="en">31–32 серии</desc>
+  </programme>
+  <programme start="20261227013000 +0400" stop="20261227023000 +0400" channel="fashionbox.hd">
+    <title lang="en">Swim week</title>
+    <desc lang="en">19–20 серии</desc>
+  </programme>
+  <programme start="20261227023000 +0400" stop="20261227033000 +0400" channel="fashionbox.hd">
+    <title lang="en">World of Luxury</title>
+    <desc lang="en">41–42 серии</desc>
+  </programme>
+  <programme start="20261227033000 +0400" stop="20261227043000 +0400" channel="fashionbox.hd">
+    <title lang="ru">NY Майами Весеннее лето</title>
+    <desc lang="ru">2, 4 серии</desc>
+  </programme>
+  <programme start="20261227043000 +0400" stop="20261227053000 +0400" channel="fashionbox.hd">
+    <title lang="en">Swim week</title>
+    <desc lang="en">9–10 серии</desc>
+  </programme>
+  <programme start="20261227053000 +0400" stop="20261227060000 +0400" channel="fashionbox.hd">
+    <title lang="en">Homme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261227060000 +0400" stop="20261227070000 +0400" channel="fashionbox.hd">
+    <title lang="en">Femme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261227070000 +0400" stop="20261227080000 +0400" channel="fashionbox.hd">
+    <title lang="en">Cities</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261227080000 +0400" stop="20261227090000 +0400" channel="fashionbox.hd">
+    <title lang="en">Look</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261227090000 +0400" stop="20261227100000 +0400" channel="fashionbox.hd">
+    <title lang="en">Cities</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261227100000 +0400" stop="20261227110000 +0400" channel="fashionbox.hd">
+    <title lang="en">Look</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261227110000 +0400" stop="20261227120000 +0400" channel="fashionbox.hd">
+    <title lang="en">Homme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261226000000 +0400" stop="20261226010000 +0400" channel="hgtv.hd">
+    <title lang="ru">Спасение мотелей</title>
+    <desc lang="ru">3 серия — Solvang Solve</desc>
+  </programme>
+  <programme start="20261226010000 +0400" stop="20261226020000 +0400" channel="hgtv.hd">
+    <title lang="ru">Жертвы ремонта</title>
+    <desc lang="ru">3 серия — The Ghosts Of Exxx-Wives' Past</desc>
+  </programme>
+  <programme start="20261226020000 +0400" stop="20261226040000 +0400" channel="hgtv.hd">
+    <title lang="ru">Новогодний дизайн своими руками</title>
+  </programme>
+  <programme start="20261226040000 +0400" stop="20261226050000 +0400" channel="hgtv.hd">
+    <title lang="ru">Жизнь на острове</title>
+    <desc lang="ru">15 сезон, 7 серия — Postcard Life In Wisconsin — 8 серия — Becoming Part Of The Community</desc>
+  </programme>
+  <programme start="20261226050000 +0400" stop="20261226060000 +0400" channel="hgtv.hd">
+    <title lang="ru">Джек-пот: мы покупаем дом</title>
+    <desc lang="ru">13 сезон, 6 серия — Blended Bliss In New Hampshire — 7 серия — Tri-State Scratch King</desc>
+  </programme>
+  <programme start="20261226060000 +0400" stop="20261226063000 +0400" channel="hgtv.hd">
+    <title lang="ru">Дом у моря за бесценок</title>
+    <desc lang="ru">19 сезон, 4 серия — A Hilton Head Hideaway</desc>
+  </programme>
+  <programme start="20261226063000 +0400" stop="20261226073000 +0400" channel="hgtv.hd">
+    <title lang="ru">Охотники за недвижимостью 114</title>
+    <desc lang="ru">12, 11 серии</desc>
+  </programme>
+  <programme start="20261226073000 +0400" stop="20261226080000 +0400" channel="hgtv.hd">
+    <title lang="ru">Игра вслепую: Лас-Вегас</title>
+    <desc lang="ru">2 сезон, 11 серия — From Shed To Modern Cottage</desc>
+  </programme>
+  <programme start="20261226080000 +0400" stop="20261226090000 +0400" channel="hgtv.hd">
+    <title lang="ru">Жизнь на острове</title>
+    <desc lang="ru">7 серия — Home Sweet Nantucket — 8 серия — Laid Back On Martha's Vineyard</desc>
+  </programme>
+  <programme start="20261226090000 +0400" stop="20261226100000 +0400" channel="hgtv.hd">
+    <title lang="ru">Спасение мотелей</title>
+    <desc lang="ru">3 серия — Solvang Solve</desc>
+  </programme>
+  <programme start="20261226100000 +0400" stop="20261226110000 +0400" channel="hgtv.hd">
+    <title lang="ru">Жертвы ремонта</title>
+    <desc lang="ru">3 серия — The Ghosts Of Exxx-Wives' Past</desc>
+  </programme>
+  <programme start="20261226110000 +0400" stop="20261226130000 +0400" channel="hgtv.hd">
+    <title lang="ru">Жизнь в Мексике</title>
+    <desc lang="ru">2 сезон, 6, 18, 8, 9 серии</desc>
+  </programme>
+  <programme start="20261226130000 +0400" stop="20261226150000 +0400" channel="hgtv.hd">
+    <title lang="ru">Несносный ремонт</title>
+    <desc lang="ru">2 сезон, 1 серия — Marriage Mulligan — 2 серия — Out Of The Gray</desc>
+  </programme>
+  <programme start="20261226150000 +0400" stop="20261226170000 +0400" channel="hgtv.hd">
+    <title lang="ru">Неограненный алмаз: Италия</title>
+    <desc lang="ru">3 серия — On A Mission — 4 серия — Marrs Take Tuscany</desc>
+  </programme>
+  <programme start="20261226170000 +0400" stop="20261226183000 +0400" channel="hgtv.hd">
+    <title lang="ru">Охотники за недвижимостью</title>
+    <desc lang="ru">Рождество: 1 серия — A Home For Holiday Memories — Рождество: 3 серия — Compromise Before Christmas</desc>
+  </programme>
+  <programme start="20261226183000 +0400" stop="20261226190000 +0400" channel="hgtv.hd">
+    <title lang="ru">Соседский патруль</title>
+    <desc lang="ru">14 серия — After Dark</desc>
+  </programme>
+  <programme start="20261226190000 +0400" stop="20261226200000 +0400" channel="hgtv.hd">
+    <title lang="ru">Самые ужасные дома Америки</title>
+    <desc lang="ru">8 сезон, 6 серия — The Ultimate Ugly Renovation</desc>
+  </programme>
+  <programme start="20261226200000 +0400" stop="20261226210000 +0400" channel="hgtv.hd">
+    <title lang="ru">Дорога реставрации с Клинтом Харпом</title>
+    <desc lang="ru">2 сезон, 8 серия — Montana Cheese Cave</desc>
+  </programme>
+  <programme start="20261226210000 +0400" stop="20261226220000 +0400" channel="hgtv.hd">
+    <title lang="ru">Дом в шоке</title>
+    <desc lang="ru">7 серия — Lies And Alibis</desc>
+  </programme>
+  <programme start="20261226220000 +0400" stop="20261226230000 +0400" channel="hgtv.hd">
+    <title lang="ru">Спасение мотелей</title>
+    <desc lang="ru">3 серия — Solvang Solve</desc>
+  </programme>
+  <programme start="20261226230000 +0400" stop="20261227000000 +0400" channel="hgtv.hd">
+    <title lang="ru">Внезапный ремонт</title>
+    <desc lang="ru">9 серия — Divided Design</desc>
+  </programme>
+  <programme start="20261227000000 +0400" stop="20261227010000 +0400" channel="hgtv.hd">
+    <title lang="ru">Джек-пот: мы покупаем дом. Где они теперь?</title>
+    <desc lang="ru">1 серия — From Coast To Coast</desc>
+  </programme>
+  <programme start="20261227010000 +0400" stop="20261227020000 +0400" channel="hgtv.hd">
+    <title lang="ru">Дом в новом свете</title>
+    <desc lang="ru">1 серия — Bachelor Pad To Family Home — 2 серия — No Place Like Home</desc>
+  </programme>
+  <programme start="20261227020000 +0400" stop="20261227030000 +0400" channel="hgtv.hd">
+    <title lang="ru">Ремонт по-гавайски</title>
+    <desc lang="ru">3 сезон, 4 серия — Squatter Shutdown</desc>
+  </programme>
+  <programme start="20261227030000 +0400" stop="20261227040000 +0400" channel="hgtv.hd">
+    <title lang="ru">Аренда на прожарку</title>
+    <desc lang="ru">2, 4 серии</desc>
+  </programme>
+  <programme start="20261227040000 +0400" stop="20261227050000 +0400" channel="hgtv.hd">
+    <title lang="ru">Жизнь на острове</title>
+    <desc lang="ru">15 сезон, 9 серия — Back Home On Newport, RI — 10 серия — Planting Roots</desc>
+  </programme>
+  <programme start="20261227050000 +0400" stop="20261227060000 +0400" channel="hgtv.hd">
+    <title lang="ru">Джек-пот: мы покупаем дом</title>
+    <desc lang="ru">13 сезон, 8 серия — Must Love Goats — 9 серия — Bangor Bucks</desc>
+  </programme>
+  <programme start="20261227060000 +0400" stop="20261227063000 +0400" channel="hgtv.hd">
+    <title lang="ru">Дом у моря за бесценок</title>
+    <desc lang="ru">19 сезон, 5 серия — Near The Water In Newport</desc>
+  </programme>
+  <programme start="20261227063000 +0400" stop="20261227070000 +0400" channel="hgtv.hd">
+    <title lang="ru">Охотники за недвижимостью 118</title>
+    <desc lang="ru">1 серия — Moving To The East Bay</desc>
+  </programme>
+  <programme start="20261227070000 +0400" stop="20261227073000 +0400" channel="hgtv.hd">
+    <title lang="ru">Охотники за недвижимостью 114</title>
+    <desc lang="ru">13 серия — Settling Down In Pennsylvania</desc>
+  </programme>
+  <programme start="20261227073000 +0400" stop="20261227080000 +0400" channel="hgtv.hd">
+    <title lang="ru">Игра вслепую: Лас-Вегас</title>
+    <desc lang="ru">2 сезон, 12 серия — 1980s Golf Club Home</desc>
+  </programme>
+  <programme start="20261227080000 +0400" stop="20261227090000 +0400" channel="hgtv.hd">
+    <title lang="ru">Жизнь на острове</title>
+    <desc lang="ru">9 серия — Settling Down In Key Largo — 10 серия — Ohioans Are Key West Bound</desc>
+  </programme>
+  <programme start="20261227090000 +0400" stop="20261227100000 +0400" channel="hgtv.hd">
+    <title lang="ru">Джек-пот: мы покупаем дом. Где они теперь?</title>
+    <desc lang="ru">1 серия — From Coast To Coast</desc>
+  </programme>
+  <programme start="20261227100000 +0400" stop="20261227110000 +0400" channel="hgtv.hd">
+    <title lang="ru">Дом в новом свете</title>
+    <desc lang="ru">1 серия — Bachelor Pad To Family Home — 2 серия — No Place Like Home</desc>
   </programme>
   <programme start="20261226000000 +0400" stop="20261226003000 +0400" channel="luxury.hd">
     <title lang="ru">Азия люкс</title>
