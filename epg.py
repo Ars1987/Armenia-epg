@@ -420,8 +420,10 @@ def parse_cartoonito(soup, day):
         raise ValueError('Cartoonito: expected Yerevan timezone')
     active = soup.select_one('.weekNavItem.active .line2 .case1')
     months = 'января февраля марта апреля мая июня июля августа сентября октября ноября декабря'.split()
-    if not active or active.get_text(' ', strip=True).lower() != f'{day.day} {months[day.month-1]}':
-        raise ValueError('Cartoonito: unexpected schedule date')
+    actual = ' '.join(active.get_text(' ', strip=True).lower().split()) if active else ''
+    expected = f'{day.day} {months[day.month-1]}'
+    if actual != expected:
+        raise ValueError(f'unexpected schedule date: expected {expected}, got {actual or "missing"}')
     items = []; current = day; previous = None
     for row in soup.select('.pItems .pItem.simple'):
         clock = row.select_one('.time'); name = row.select_one('.title .primary')
@@ -447,7 +449,7 @@ def get_cartoonito(url=CARTOONITO_URL, label="Cartoonito"):
         print(label, 'city:', e)
     for i in range(-1, DAYS+1):
         day = TODAY + timedelta(days=i)
-        suffix = {-1:'na_vchera/', 0:'na_segodnya/', 1:'na_zavtra/'}.get(i, day.strftime('na_%d-%m-%Y/'))
+        suffix = day.strftime('na_%d-%m-%Y/')
         try:
             rows = parse_cartoonito(get_page(url + suffix), day)
             items.extend(rows)
