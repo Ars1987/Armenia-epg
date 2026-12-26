@@ -71,7 +71,7 @@ CHANNELS['nano.hd'] = 'NANO HD'
 CHANNELS['songtvarmenia.hd'] = 'SongTV Armenia HD'
 CHANNELS['songtvrussia.hd'] = 'SongTV Russia HD'
 CHANNELS['cvetnyashki.tv'] = 'Цветняшки ТВ HD'
-CHANNELS['englishclub.hd'] = 'English Club TV HD'
+CHANNELS['englishclub.hd'] = 'English Club HD'
 FAST = ('fastsports','fastsports1','fastsports2')
 session = requests.Session()
 session.headers.update({'User-Agent':'Mozilla/5.0','Accept-Language':'hy,ru,en'})
@@ -259,37 +259,57 @@ def get_antifriz(slug):
     return calculate_stop(items)
 
 def parse_5tv(soup, day):
-    heading = soup.select_one('.section_title')
     months = ('January','February','March','April','May','June','July','August','September','October','November','December')
-    expected = f'{months[day.month-1]} {day.day}'
-    if not heading or heading.get_text(' ', strip=True).split(',')[0].strip() != expected:
-        return []
-    items = []; current = day; previous = None
-    for row in soup.select('ul.list_tv > li > a'):
-        clock = row.select_one('span.time_tv')
-        if not clock: continue
-        try: t = datetime.strptime(clock.get_text(strip=True), '%H:%M').time()
-        except ValueError: continue
-        if previous is not None and t < previous: current += timedelta(days=1)
-        previous = t
-        clock.extract()
-        title = ' '.join(row.get_text(' ', strip=True).split())
-        if title: items.append(dict(start=datetime.combine(current,t,TZ),title=title))
+    weekdays = ('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday')
+    expected = f'{months[day.month-1]} {day.day}, {weekdays[day.weekday()]}'
+    blocks = soup.select('.tv_block .tab_block') or [soup]
+    items = []
+    for block in blocks:
+        heading = block.select_one('.section_title')
+        if not heading or not ' '.join(heading.get_text(' ', strip=True).split()).endswith(expected):
+            continue
+        current = day; previous = None
+        for row in block.select('ul.list_tv > li > a'):
+            clock = row.select_one('span.time_tv')
+            if not clock: continue
+            try: t = datetime.strptime(clock.get_text(strip=True), '%H:%M').time()
+            except ValueError: continue
+            if previous is not None and t < previous: current += timedelta(days=1)
+            previous = t
+            title = ' '.join(row.get_text(' ', strip=True).split())
+            title = title[len(clock.get_text(strip=True)):].strip()
+            if title: items.append(dict(start=datetime.combine(current,t,TZ),title=title))
     return items
+
 
 def get_5tv():
     url = 'https://www.5tv.am/schedule.html'
-    items = []
+    items = []; loaded = set()
+    try:
+        soup = get_page(url)
+        for i in range(-1,DAYS+1):
+            day = TODAY + timedelta(days=i)
+            rows = parse_5tv(soup,day)
+            if rows:
+                items.extend(rows); loaded.add(day)
+                print('5 TV official GET',day,'Starts:',len(rows))
+    except Exception as e:
+        print('5 TV official GET:',e)
+        if getattr(getattr(e,'response',None),'status_code',None) in (401,403,429):
+            return calculate_stop(items)
     for i in range(-1,DAYS+1):
         day = TODAY + timedelta(days=i)
+        if day in loaded: continue
         stamp = int(datetime.combine(day,datetime.min.time(),TZ).timestamp()*1000)
         try:
             r = session.post(url,data={'date':str(stamp),'action':'scheduleArchive'},headers={'X-Requested-With':'XMLHttpRequest','Referer':url,'Origin':'https://www.5tv.am'},timeout=30)
+            if r.status_code in (401,403,429):
+                print('5 TV official POST access limited:',r.status_code); break
             r.raise_for_status()
             rows = parse_5tv(BeautifulSoup(r.content.decode('utf-8-sig'),'html.parser'),day)
             items.extend(rows)
-            print('5 TV official',day,'Programmes:',len(rows))
-        except Exception as e: print('5 TV official',day,e)
+            print('5 TV official POST',day,'Starts:',len(rows))
+        except Exception as e: print('5 TV official POST',day,e)
     return calculate_stop(items)
 
 DELTA_WEEKDAYS = ('MONDAY','TUESDAY','WEDNESDAY','THURSDAY','FRIDAY','SATURDAY','SUNDAY')
