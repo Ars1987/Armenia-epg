@@ -72,6 +72,7 @@ CHANNELS['songtvarmenia.hd'] = 'SongTV Armenia HD'
 CHANNELS['songtvrussia.hd'] = 'SongTV Russia HD'
 CHANNELS['cvetnyashki.tv'] = 'Цветняшки ТВ HD'
 CHANNELS['englishclub.hd'] = 'English Club HD'
+CHANNELS['planb.hd'] = 'Plan B HD'
 FAST = ('fastsports','fastsports1','fastsports2')
 session = requests.Session()
 session.headers.update({'User-Agent':'Mozilla/5.0','Accept-Language':'hy,ru,en'})
@@ -483,6 +484,9 @@ def parse_mobikino(data):
 ENGLISH_API = 'https://kcell.server-api.lfstrm.tv/epg/v2/schedules/000008054/'
 ENGLISH_URL = 'https://mobikino.kz/channels/559ee75878d7270195008a87/program'
 
+PLANB_API = 'https://kcell.server-api.lfstrm.tv/epg/v2/schedules/000007625/'
+PLANB_URL = 'https://mobikino.kz/channels/67091cee8c8dfd7e8ed127ac/program'
+
 def get_mobikino(api=MOBI_API, url=MOBI_URL, label='MobiKino Цветняшки'):
     items = []
     begin = datetime.combine(TODAY, datetime.min.time(), TZ)
@@ -571,6 +575,7 @@ def main():
     sources['songtvrussia.hd'] = get_mail_channel('2486', 'SongTV Russia HD')
     sources['cvetnyashki.tv'] = get_mobikino()
     sources['englishclub.hd'] = get_mobikino(ENGLISH_API, ENGLISH_URL, 'English Club')
+    sources['planb.hd'] = get_mobikino(PLANB_API, PLANB_URL, 'Plan B HD')
     for k,(_,slug) in ANTI.items(): sources[k]=get_antifriz(slug)
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'cartoonito.hd'), 'url').text = CARTOONITO_URL + 'na_segodnya/'
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'fashionbox.hd'), 'url').text = FASHIONBOX_URL + 'na_segodnya/'
@@ -583,6 +588,7 @@ def main():
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'songtvrussia.hd'), 'url').text = 'https://tv.mail.ru/erevan/channel/2486/'
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'cvetnyashki.tv'), 'url').text = MOBI_URL
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'englishclub.hd'), 'url').text = ENGLISH_URL
+    ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'planb.hd'), 'url').text = PLANB_URL
     begin=datetime.combine(TODAY,datetime.min.time(),TZ); end=begin+timedelta(days=DAYS); total=0
     for k in CHANNELS:
         fresh=sources.get(k,[]); items=list(fresh)
