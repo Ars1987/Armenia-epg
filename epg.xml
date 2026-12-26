@@ -24089,47 +24089,47 @@
   </programme>
   <programme start="20261226000000 +0400" stop="20261226010000 +0400" channel="1tvinternational.am">
     <title lang="hy">Բառ առ բառ</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798268981" />
   </programme>
   <programme start="20261226010000 +0400" stop="20261226020000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225210000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225210000.jpg?1798268981" />
   </programme>
   <programme start="20261226020000 +0400" stop="20261226030000 +0400" channel="1tvinternational.am">
     <title lang="hy">Մերոնք</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225220000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225220000.jpg?1798268981" />
   </programme>
   <programme start="20261226030000 +0400" stop="20261226040000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225230000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225230000.jpg?1798268981" />
   </programme>
   <programme start="20261226040000 +0400" stop="20261226050000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226000000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226000000.jpg?1798268981" />
   </programme>
   <programme start="20261226050000 +0400" stop="20261226060000 +0400" channel="1tvinternational.am">
     <title lang="hy">Անկախություն</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226010000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226010000.jpg?1798268981" />
   </programme>
   <programme start="20261226060000 +0400" stop="20261226070000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226020000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226020000.jpg?1798268981" />
   </programme>
   <programme start="20261226070000 +0400" stop="20261226080000 +0400" channel="1tvinternational.am">
     <title lang="hy">Հարցազրույց Աննա Դանիելյանի հետ</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226030000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226030000.jpg?1798268981" />
   </programme>
   <programme start="20261226080000 +0400" stop="20261226090000 +0400" channel="1tvinternational.am">
     <title lang="hy">Արհեստական և բանական</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226040000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226040000.jpg?1798268981" />
   </programme>
   <programme start="20261226090000 +0400" stop="20261226100000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226050000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226050000.jpg?1798268981" />
   </programme>
   <programme start="20261226100000 +0400" stop="20261226110000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226060000.jpg?1798268455" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226060000.jpg?1798268981" />
   </programme>
   <programme start="20261226110000 +0400" stop="20261226120000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
@@ -24379,9 +24379,13 @@
     <title lang="ru">Мистер Бин</title>
     <desc lang="ru">Автомобильные войны</desc>
   </programme>
-  <programme start="20261226111000 +0400" stop="20261226161500 +0400" channel="cartoonito.hd">
+  <programme start="20261226111000 +0400" stop="20261226112500 +0400" channel="cartoonito.hd">
     <title lang="ru">Мистер Бин</title>
-    <desc lang="ru">"Свадьба", "Сестра!" и 20 др.</desc>
+    <desc lang="ru">Свадьба</desc>
+  </programme>
+  <programme start="20261226112500 +0400" stop="20261226161500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Сестра!", "Случай с котом" и 19 др.</desc>
   </programme>
   <programme start="20261226161500 +0400" stop="20261226163000 +0400" channel="cartoonito.hd">
     <title lang="ru">Суперпес Крипто спешит на помощь</title>
