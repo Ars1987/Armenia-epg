@@ -283,7 +283,7 @@ def parse_5tv(soup, day):
 
 
 def get_5tv():
-    url = 'https://www.5tv.am/schedule.html'
+    url = 'https://5tv.am/schedule.html'
     items = []; loaded = set()
     try:
         soup = get_page(url)
@@ -302,7 +302,7 @@ def get_5tv():
         if day in loaded: continue
         stamp = int(datetime.combine(day,datetime.min.time(),TZ).timestamp()*1000)
         try:
-            r = session.post(url,data={'date':str(stamp),'action':'scheduleArchive'},headers={'X-Requested-With':'XMLHttpRequest','Referer':url,'Origin':'https://www.5tv.am'},timeout=30)
+            r = session.post(url,data={'date':str(stamp),'action':'scheduleArchive'},headers={'X-Requested-With':'XMLHttpRequest','Referer':url,'Origin':'https://5tv.am'},timeout=30)
             if r.status_code in (401,403,429):
                 print('5 TV official POST access limited:',r.status_code); break
             r.raise_for_status()
