@@ -1707,6 +1707,14 @@
     <title lang="hy">Հանրային քննարկում Տաթև Դանիելյանի հետ</title>
     <icon src="https://1tv.am/storage/tv-programs/26/09/21/Wlc28dvVQvRWXllk.webp" />
   </programme>
+  <programme start="20261226230000 +0400" stop="20261227000000 +0400" channel="am3abr">
+    <title lang="hy">Լուրեր հավելված</title>
+    <icon src="https://1tv.am/images/program/1/471/1.jpeg" />
+  </programme>
+  <programme start="20261227000000 +0400" stop="20261227010000 +0400" channel="am3abr">
+    <title lang="hy">Լուրեր</title>
+    <icon src="https://1tv.am/images/program/1/204/274x300.jpeg" />
+  </programme>
   <programme start="20261226000000 +0400" stop="20261226000300 +0400" channel="atv.am">
     <title lang="hy">Օրհներգ</title>
   </programme>
@@ -5730,6 +5738,18 @@
   <programme start="20261231020000 +0400" stop="20261231035000 +0400" channel="freenews.am">
     <title lang="hy">Ամանորյա պատմություններ</title>
   </programme>
+  <programme start="20261231035000 +0400" stop="20261231060000 +0400" channel="freenews.am">
+    <title lang="hy">Գեղարվեստական ֆիլմ</title>
+  </programme>
+  <programme start="20261231060000 +0400" stop="20261231060500 +0400" channel="freenews.am">
+    <title lang="hy">Օրհներգ</title>
+  </programme>
+  <programme start="20261231060500 +0400" stop="20261231063500 +0400" channel="freenews.am">
+    <title lang="hy">Ազատ Լուրեր</title>
+  </programme>
+  <programme start="20261231063500 +0400" stop="20261231073500 +0400" channel="freenews.am">
+    <title lang="hy">Ամանորյա պարահանդես</title>
+  </programme>
   <programme start="20261226000000 +0400" stop="20261226003000 +0400" channel="armnews24.am">
     <title lang="hy">Հակիրճ լուրեր և ռեպորտաժներ</title>
   </programme>
@@ -6685,6 +6705,36 @@
     <title lang="ru">Западня</title>
     <desc lang="ru">Это мир, в котором ломаются судьбы, в котором болото жизни поглощает все светлые пятна, заставляя подчиняться своим жестоким, несправедливым законам. А жизнь тех, кто стремится вырваться из этого, превращается в ад, а платой становится потеря близких</desc>
   </programme>
+  <programme start="20261227114000 +0400" stop="20261227125000 +0400" channel="shantserial.am">
+    <title lang="ru">Прем и Лила</title>
+  </programme>
+  <programme start="20261227125000 +0400" stop="20261227141000 +0400" channel="shantserial.am">
+    <title lang="ru">Императрица Ки</title>
+    <desc lang="ru">Ки Сын-нян родилась в Корё и стала императрицей китайской династии Юань. Борьба с соперницей за сердце императора и противостояние двух правителей за её расположение – любовные треугольники в этой истории масштабны и преисполнены политики</desc>
+  </programme>
+  <programme start="20261227141000 +0400" stop="20261227161500 +0400" channel="shantserial.am">
+    <title lang="ru">Дневник Элен</title>
+    <desc lang="ru">Сериал рассказывает о жизни студентов. Он раскрывает вопросы жизни учебы, отношений с родителями, первой влюблённости современной молодёжи 17-18 лет</desc>
+  </programme>
+  <programme start="20261227161500 +0400" stop="20261227174500 +0400" channel="shantserial.am">
+    <title lang="ru">Раскрытые дела</title>
+    <desc lang="ru">Вы пройдёте по следам преступлений, увидите, как работают современные методы расследования, и узнаете, какие детали помогли раскрыть правду</desc>
+  </programme>
+  <programme start="20261227174500 +0400" stop="20261227191500 +0400" channel="shantserial.am">
+    <title lang="ru">Тайная любовь</title>
+  </programme>
+  <programme start="20261227191500 +0400" stop="20261227203500 +0400" channel="shantserial.am">
+    <title lang="ru">Страсти по-итальянски</title>
+    <desc lang="ru">История Барбары Нарди, молодой привлекательной женщины, мечтающей добиться суперкарьеры в профессии врача, но не желающей при этом жертвовать ни своей семьей, ни любовью</desc>
+  </programme>
+  <programme start="20261227203500 +0400" stop="20261227215500 +0400" channel="shantserial.am">
+    <title lang="ru">Западня</title>
+    <desc lang="ru">Это мир, в котором ломаются судьбы, в котором болото жизни поглощает все светлые пятна, заставляя подчиняться своим жестоким, несправедливым законам. А жизнь тех, кто стремится вырваться из этого, превращается в ад, а платой становится потеря близких</desc>
+  </programme>
+  <programme start="20261227215500 +0400" stop="20261227232500 +0400" channel="shantserial.am">
+    <title lang="ru">Императрица Ки</title>
+    <desc lang="ru">Ки Сын-нян родилась в Корё и стала императрицей китайской династии Юань. Борьба с соперницей за сердце императора и противостояние двух правителей за её расположение – любовные треугольники в этой истории масштабны и преисполнены политики</desc>
+  </programme>
   <programme start="20261225234000 +0400" stop="20261226000500 +0400" channel="shantpremium.am">
     <title lang="ru">Армяне мира</title>
     <desc lang="ru">Приглашаем вас окунуться в увлекательный мир армянской диаспоры вместе с нашей программой! Каждый выпуск раскрывает истории успеха и достижения армян, живущих далеко от исторической родины. Мы расскажем о тех, кто внес значительный вклад в культуру, науку, бизнес и общественную жизнь в разных странах мира. Армения</desc>
@@ -6855,6 +6905,50 @@
     <title lang="ru">Сладкая суббота, вкусное воскресенье</title>
     <desc lang="ru">Планируете провести выходные дома? Это отличный повод порадовать себя и близких необычными сладостями. Вдохновляющие рецепты, простые советы по оформлению десертов и полезные лайфхаки для уютного чаепития помогут сделать субботу и воскресенье по-настоящему вкусными. Узнайте, как из простых ингредиентов создать настоящие кулинарные шедевры, наполнить дом ароматом свежей выпечки и подарить себе радость творчества на кухне</desc>
   </programme>
+  <programme start="20261227112500 +0400" stop="20261227132500 +0400" channel="shantpremium.am">
+    <title lang="en">X Factor Kids</title>
+    <desc lang="en">Юные участники раскрывают вокальные способности и делают первые шаги на большой сцене. Им предстоит справляться с волнением, осваивать новые музыкальные номера и доказывать, что талант, трудолюбие и уверенность помогают достигать высоких результатов. Яркие выступления, искренняя поддержка наставников и эмоциональная реакция зрителей создают атмосферу настоящего музыкального праздника</desc>
+  </programme>
+  <programme start="20261227132500 +0400" stop="20261227142000 +0400" channel="shantpremium.am">
+    <title lang="ru">МедИнфо</title>
+    <desc lang="ru">Здоровье – это самое ценное, что у нас есть. И теперь у вас есть возможность получить всю необходимую медицинскую информацию прямо из первых рук! Программа приглашает вас в мир профессиональной медицины, где опытные врачи и специалисты делятся своими знаниями и опытом. В каждом выпуске мы рассматриваем актуальные вопросы здоровья, обсуждаем современные методы лечения и профилактики различных заболеваний. Армения</desc>
+  </programme>
+  <programme start="20261227142000 +0400" stop="20261227150000 +0400" channel="shantpremium.am">
+    <title lang="ru">Автопарад</title>
+    <desc lang="ru">Готовы отправиться в захватывающее путешествие в мир автомобилей? Тогда присоединяйтесь к нашей программе, где каждая деталь имеет значение! Здесь мы говорим не только о машинах, но и обо всем, что с ними связано: от технических характеристик до историй знаменитых автогонщиков. Армения</desc>
+  </programme>
+  <programme start="20261227150000 +0400" stop="20261227160000 +0400" channel="shantpremium.am">
+    <title lang="en">Womens club</title>
+    <desc lang="en">Приглашаем всех женщин присоединиться к клубу, где каждая найдет что-то свое! В программе обсуждаем актуальные темы, делимся советами по красоте, здоровью и стилю, вдохновляемся историями успеха и учимся жить полной жизнью. Наши эксперты помогут вам раскрыть свой потенциал и стать лучшей версией себя! Армения</desc>
+  </programme>
+  <programme start="20261227160000 +0400" stop="20261227173000 +0400" channel="shantpremium.am">
+    <title lang="ru">т/с Могучие рейнджеры</title>
+    <desc lang="ru">Во время очередной высадки на Луну космонавты Земли находят странную металлическую бочку, и случайно открывают ее. На самом деле бочка была магической темницей. Так после 10000 лет заключения освобождается злая и могущественная волшебница Рита Репульса (Рита Отвратительная). Она тут же возводит себе на Луне дворец, создает армию из отвратительных Патрулей и решает захватить Землю. В этом ей помогают ее помощники – тупоумные Скватт и Бабу, злобный Голдар, и старый ученый-маг Финстер. Реж: Теренс Х. Уинклесс, Джон Стюарт, Роберт Хьюз. В ролях: Ричард Стивен Хорвиц, Дэвид Йост, Пол Шриер, Джейсон Нэрви, Барбара Гудсон, Эми Джо Джонсон, Джейсон Дэвид Фрэнк, Ричард Дженелл, Роберт Аксельрод, Керриган Махан. США, Япония, 1993, фантастика, комедия, боевик, триллер, приключения, для всей семьи</desc>
+  </programme>
+  <programme start="20261227173000 +0400" stop="20261227182000 +0400" channel="shantpremium.am">
+    <title lang="ru">т/с В городе</title>
+    <desc lang="ru">В этом сериале зрителей ждет увлекательное путешествие по улицам современного города вместе с колоритными персонажами. Армен, Ваан и их друзья ежедневно попадают в комичные и нелепые ситуации, пытаясь решить бытовые вопросы, найти общий язык с соседями и не потерять оптимизм. Каждый эпизод – это новая история о дружбе, любви и маленьких радостях, которые делают жизнь в большом городе по-настоящему интересной и непредсказуемой. Смех, доброта и настоящие эмоции ждут зрителей в каждой серии. Армения</desc>
+  </programme>
+  <programme start="20261227182000 +0400" stop="20261227191000 +0400" channel="shantpremium.am">
+    <title lang="ru">По жизненным путям</title>
+    <desc lang="ru">Путь каждого человека уникален, и программа предлагает заглянуть в судьбы тех, кто прошел через испытания и нашел силы двигаться дальше. В каждом выпуске – реальные истории людей, их успехи и трудности, радости и печали. Вместе с героями программы вы пройдете через их жизненные пути, узнаете, как они справлялись с вызовами и находили смысл в жизни. Присоединяйтесь к этому эмоциональному путешествию и черпайте вдохновение для своих собственных свершений! Армения</desc>
+  </programme>
+  <programme start="20261227191000 +0400" stop="20261227200000 +0400" channel="shantpremium.am">
+    <title lang="ru">Сладкая суббота, вкусное воскресенье</title>
+    <desc lang="ru">Планируете провести выходные дома? Это отличный повод порадовать себя и близких необычными сладостями. Вдохновляющие рецепты, простые советы по оформлению десертов и полезные лайфхаки для уютного чаепития помогут сделать субботу и воскресенье по-настоящему вкусными. Узнайте, как из простых ингредиентов создать настоящие кулинарные шедевры, наполнить дом ароматом свежей выпечки и подарить себе радость творчества на кухне</desc>
+  </programme>
+  <programme start="20261227200000 +0400" stop="20261227220000 +0400" channel="shantpremium.am">
+    <title lang="en">X Factor Kids</title>
+    <desc lang="en">Юные участники раскрывают вокальные способности и делают первые шаги на большой сцене. Им предстоит справляться с волнением, осваивать новые музыкальные номера и доказывать, что талант, трудолюбие и уверенность помогают достигать высоких результатов. Яркие выступления, искренняя поддержка наставников и эмоциональная реакция зрителей создают атмосферу настоящего музыкального праздника</desc>
+  </programme>
+  <programme start="20261227220000 +0400" stop="20261227233000 +0400" channel="shantpremium.am">
+    <title lang="ru">Вечер на Шанте</title>
+    <desc lang="ru">«Вечер на Шанте с Григом» – это развлекательная программа, которая выходит в вечернее время и предлагает зрителям легкую, но неглупую альтернативу типичному прайм-тайму. В центре каждого выпуска – беседы ни о чем и обо всем сразу, где юмор соседствует с самоиронией, а привычные житейские сюжеты вдруг раскрываются с неожиданной стороны. Армения</desc>
+  </programme>
+  <programme start="20261227233000 +0400" stop="20261227235500 +0400" channel="shantpremium.am">
+    <title lang="ru">Армяне мира</title>
+    <desc lang="ru">Приглашаем вас окунуться в увлекательный мир армянской диаспоры вместе с нашей программой! Каждый выпуск раскрывает истории успеха и достижения армян, живущих далеко от исторической родины. Мы расскажем о тех, кто внес значительный вклад в культуру, науку, бизнес и общественную жизнь в разных странах мира. Армения</desc>
+  </programme>
   <programme start="20261226000000 +0400" stop="20261226013000 +0400" channel="atvfilmzone.am">
     <title lang="hy">Լայֆհաք</title>
     <desc lang="hy">Առօրյան ավելի հարմարավետ դարձնելու համար անհրաժեշտ չէ միշտ մեծ ծախսեր կամ բարդ լուծումներ փնտրել: Պարզ, մատչելի և փորձված հնարքները կօգնեն արագ կարգավորել կենցաղային խնդիրները, խնայել ժամանակն ու միջոցները, ճիշտ կազմակերպել տարածքը և արդյունավետ օգտագործել ամենօրյա իրերը: Օգտակար խորհուրդները հեշտ է կիրառել տանը, աշխատանքի վայրում կամ ճանապարհորդության ընթացքում՝ դարձնելով սովորական գործերը ավելի արագ, հարմար և արդյունավետ. Армения</desc>
@@ -6974,6 +7068,42 @@
   <programme start="20261227103000 +0400" stop="20261227120000 +0400" channel="atvfilmzone.am">
     <title lang="hy">Պրանկ</title>
     <desc lang="hy">Անսպասելի կատակներ, զվարճալի փորձություններ և ինքնատիպ իրավիճակներ, որոնք սովորական օրը վերածում են ուրախ արկածի: Անմեղ խաբկանքների, զարմանալի շրջադարձերի և անկեղծ արձագանքների միջոցով ստեղծվում են հումորով լի պահեր: Հուզական արձագանքները, շփոթված հայացքներն ու անկեղծ ծիծաղը ապահովում են թեթև, զվարճալի և բարձր տրամադրությամբ դիտում՝ բոլոր նրանց համար, ովքեր սիրում են անակնկալներ և լավ հումոր. Армения</desc>
+  </programme>
+  <programme start="20261227120000 +0400" stop="20261227133000 +0400" channel="atvfilmzone.am">
+    <title lang="hy">Լայֆհաք</title>
+    <desc lang="hy">Առօրյան ավելի հարմարավետ դարձնելու համար անհրաժեշտ չէ միշտ մեծ ծախսեր կամ բարդ լուծումներ փնտրել: Պարզ, մատչելի և փորձված հնարքները կօգնեն արագ կարգավորել կենցաղային խնդիրները, խնայել ժամանակն ու միջոցները, ճիշտ կազմակերպել տարածքը և արդյունավետ օգտագործել ամենօրյա իրերը: Օգտակար խորհուրդները հեշտ է կիրառել տանը, աշխատանքի վայրում կամ ճանապարհորդության ընթացքում՝ դարձնելով սովորական գործերը ավելի արագ, հարմար և արդյունավետ. Армения</desc>
+  </programme>
+  <programme start="20261227133000 +0400" stop="20261227145500 +0400" channel="atvfilmzone.am">
+    <title lang="hy">Լայֆհաք</title>
+    <desc lang="hy">Առօրյան ավելի հարմարավետ դարձնելու համար անհրաժեշտ չէ միշտ մեծ ծախսեր կամ բարդ լուծումներ փնտրել: Պարզ, մատչելի և փորձված հնարքները կօգնեն արագ կարգավորել կենցաղային խնդիրները, խնայել ժամանակն ու միջոցները, ճիշտ կազմակերպել տարածքը և արդյունավետ օգտագործել ամենօրյա իրերը: Օգտակար խորհուրդները հեշտ է կիրառել տանը, աշխատանքի վայրում կամ ճանապարհորդության ընթացքում՝ դարձնելով սովորական գործերը ավելի արագ, հարմար և արդյունավետ. Армения</desc>
+  </programme>
+  <programme start="20261227145500 +0400" stop="20261227150000 +0400" channel="atvfilmzone.am">
+    <title lang="hy">Наапет всемогущий – Ամենակարող Նահապետը</title>
+    <desc lang="hy">Հասարակական կյանքին, մարդկանց առօրյային և արդիական խնդիրներին նվիրված տեղեկատվական ու ճանաչողական անդրադարձեր: Իրական պատմությունների, հետաքրքիր զրույցների և փորձագիտական դիտարկումների միջոցով ներկայացվում են կարևոր թեմաներ, օգտակար գիտելիքներ ու կյանքի տարբեր ոլորտներին վերաբերող ուշագրավ փաստեր՝ հասանելի և հետաքրքիր ձևաչափով. Армения</desc>
+  </programme>
+  <programme start="20261227150000 +0400" stop="20261227163000 +0400" channel="atvfilmzone.am">
+    <title lang="hy">Զվարճալի վիդեո</title>
+    <desc lang="hy">Առօրյա կյանքի զվարճալի դրվագները, անսպասելի միջադեպերն ու յուրօրինակ արձագանքները միավորվում են թեթև և ուրախ ժամանցի շուրջ: Տեսանյութերի բազմազան ընտրանին առաջարկում է դիտել զվարճալի իրավիճակներ, մարդկանց անկեղծ հույզերն ու կենդանիների զարմանալի արարքները, որոնք կարող են ժպիտ պարգևել և բարձրացնել տրամադրությունը: Անկաշկանդ մթնոլորտ, արագ զարգացող դեպքեր և շատ ծիծաղ՝ հաճելի հանգստի համար</desc>
+  </programme>
+  <programme start="20261227163000 +0400" stop="20261227180000 +0400" channel="atvfilmzone.am">
+    <title lang="hy">Պրանկ</title>
+    <desc lang="hy">Անսպասելի կատակներ, զվարճալի փորձություններ և ինքնատիպ իրավիճակներ, որոնք սովորական օրը վերածում են ուրախ արկածի: Անմեղ խաբկանքների, զարմանալի շրջադարձերի և անկեղծ արձագանքների միջոցով ստեղծվում են հումորով լի պահեր: Հուզական արձագանքները, շփոթված հայացքներն ու անկեղծ ծիծաղը ապահովում են թեթև, զվարճալի և բարձր տրամադրությամբ դիտում՝ բոլոր նրանց համար, ովքեր սիրում են անակնկալներ և լավ հումոր. Армения</desc>
+  </programme>
+  <programme start="20261227180000 +0400" stop="20261227193000 +0400" channel="atvfilmzone.am">
+    <title lang="hy">Լայֆհաք</title>
+    <desc lang="hy">Առօրյան ավելի հարմարավետ դարձնելու համար անհրաժեշտ չէ միշտ մեծ ծախսեր կամ բարդ լուծումներ փնտրել: Պարզ, մատչելի և փորձված հնարքները կօգնեն արագ կարգավորել կենցաղային խնդիրները, խնայել ժամանակն ու միջոցները, ճիշտ կազմակերպել տարածքը և արդյունավետ օգտագործել ամենօրյա իրերը: Օգտակար խորհուրդները հեշտ է կիրառել տանը, աշխատանքի վայրում կամ ճանապարհորդության ընթացքում՝ դարձնելով սովորական գործերը ավելի արագ, հարմար և արդյունավետ. Армения</desc>
+  </programme>
+  <programme start="20261227193000 +0400" stop="20261227205500 +0400" channel="atvfilmzone.am">
+    <title lang="hy">Լայֆհաք</title>
+    <desc lang="hy">Առօրյան ավելի հարմարավետ դարձնելու համար անհրաժեշտ չէ միշտ մեծ ծախսեր կամ բարդ լուծումներ փնտրել: Պարզ, մատչելի և փորձված հնարքները կօգնեն արագ կարգավորել կենցաղային խնդիրները, խնայել ժամանակն ու միջոցները, ճիշտ կազմակերպել տարածքը և արդյունավետ օգտագործել ամենօրյա իրերը: Օգտակար խորհուրդները հեշտ է կիրառել տանը, աշխատանքի վայրում կամ ճանապարհորդության ընթացքում՝ դարձնելով սովորական գործերը ավելի արագ, հարմար և արդյունավետ. Армения</desc>
+  </programme>
+  <programme start="20261227205500 +0400" stop="20261227210000 +0400" channel="atvfilmzone.am">
+    <title lang="hy">Наапет всемогущий – Ամենակարող Նահապետը</title>
+    <desc lang="hy">Հասարակական կյանքին, մարդկանց առօրյային և արդիական խնդիրներին նվիրված տեղեկատվական ու ճանաչողական անդրադարձեր: Իրական պատմությունների, հետաքրքիր զրույցների և փորձագիտական դիտարկումների միջոցով ներկայացվում են կարևոր թեմաներ, օգտակար գիտելիքներ ու կյանքի տարբեր ոլորտներին վերաբերող ուշագրավ փաստեր՝ հասանելի և հետաքրքիր ձևաչափով. Армения</desc>
+  </programme>
+  <programme start="20261227210000 +0400" stop="20261227223000 +0400" channel="atvfilmzone.am">
+    <title lang="hy">Զվարճալի վիդեո</title>
+    <desc lang="hy">Առօրյա կյանքի զվարճալի դրվագները, անսպասելի միջադեպերն ու յուրօրինակ արձագանքները միավորվում են թեթև և ուրախ ժամանցի շուրջ: Տեսանյութերի բազմազան ընտրանին առաջարկում է դիտել զվարճալի իրավիճակներ, մարդկանց անկեղծ հույզերն ու կենդանիների զարմանալի արարքները, որոնք կարող են ժպիտ պարգևել և բարձրացնել տրամադրությունը: Անկաշկանդ մթնոլորտ, արագ զարգացող դեպքեր և շատ ծիծաղ՝ հաճելի հանգստի համար</desc>
   </programme>
   <programme start="20261225220000 +0400" stop="20261226000100 +0400" channel="armount.am">
     <title lang="hy">Գեղարվեստական ֆիլմ</title>
@@ -24290,63 +24420,63 @@
   </programme>
   <programme start="20261226000000 +0400" stop="20261226010000 +0400" channel="1tvinternational.am">
     <title lang="hy">Բառ առ բառ</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798279653" />
   </programme>
   <programme start="20261226010000 +0400" stop="20261226020000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225210000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225210000.jpg?1798279653" />
   </programme>
   <programme start="20261226020000 +0400" stop="20261226030000 +0400" channel="1tvinternational.am">
     <title lang="hy">Մերոնք</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225220000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225220000.jpg?1798279653" />
   </programme>
   <programme start="20261226030000 +0400" stop="20261226040000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225230000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225230000.jpg?1798279653" />
   </programme>
   <programme start="20261226040000 +0400" stop="20261226050000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226000000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226000000.jpg?1798279653" />
   </programme>
   <programme start="20261226050000 +0400" stop="20261226060000 +0400" channel="1tvinternational.am">
     <title lang="hy">Անկախություն</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226010000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226010000.jpg?1798279653" />
   </programme>
   <programme start="20261226060000 +0400" stop="20261226070000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226020000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226020000.jpg?1798279653" />
   </programme>
   <programme start="20261226070000 +0400" stop="20261226080000 +0400" channel="1tvinternational.am">
     <title lang="hy">Հարցազրույց Աննա Դանիելյանի հետ</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226030000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226030000.jpg?1798279653" />
   </programme>
   <programme start="20261226080000 +0400" stop="20261226090000 +0400" channel="1tvinternational.am">
     <title lang="hy">Արհեստական և բանական</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226040000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226040000.jpg?1798279653" />
   </programme>
   <programme start="20261226090000 +0400" stop="20261226100000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226050000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226050000.jpg?1798279653" />
   </programme>
   <programme start="20261226100000 +0400" stop="20261226110000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226060000.jpg?1798270081" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226060000.jpg?1798279653" />
   </programme>
   <programme start="20261226110000 +0400" stop="20261226120000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-en.png" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226070000.jpg?1798279653" />
   </programme>
   <programme start="20261226120000 +0400" stop="20261226130000 +0400" channel="1tvinternational.am">
     <title lang="hy">Հանրայինի արխիվից</title>
-    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226080000.jpg?1798279653" />
   </programme>
   <programme start="20261226130000 +0400" stop="20261226140000 +0400" channel="1tvinternational.am">
     <title lang="hy">Լուրեր</title>
-    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226090000.jpg?1798279653" />
   </programme>
   <programme start="20261226140000 +0400" stop="20261226150000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
+    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-en.png" />
   </programme>
   <programme start="20261226150000 +0400" stop="20261226160000 +0400" channel="1tvinternational.am">
     <title lang="hy">Զանգակ-բամբակ</title>
@@ -24374,6 +24504,18 @@
   </programme>
   <programme start="20261226210000 +0400" stop="20261226220000 +0400" channel="1tvinternational.am">
     <title lang="hy">Լուրեր</title>
+    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
+  </programme>
+  <programme start="20261226220000 +0400" stop="20261226230000 +0400" channel="1tvinternational.am">
+    <title lang="en">Program</title>
+    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
+  </programme>
+  <programme start="20261226230000 +0400" stop="20261227000000 +0400" channel="1tvinternational.am">
+    <title lang="en">Program</title>
+    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
+  </programme>
+  <programme start="20261227000000 +0400" stop="20261227010000 +0400" channel="1tvinternational.am">
+    <title lang="en">Program</title>
     <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
   </programme>
   <programme start="20261225233000 +0400" stop="20261226000500 +0400" channel="1tvamerica.am">
@@ -24508,6 +24650,22 @@
     <title lang="en">Public Discussion with Tatev Danielyan</title>
     <icon src="https://1tv.am/storage/tv-programs/26/09/21/Wlc28dvVQvRWXllk.webp" />
   </programme>
+  <programme start="20261226220000 +0400" stop="20261226233000 +0400" channel="1tvamerica.am">
+    <title lang="hy">Առավոտ լուսո WEEKEND</title>
+    <icon src="https://1tv.am/images/program/1/328/530x300.jpeg" />
+  </programme>
+  <programme start="20261226233000 +0400" stop="20261227010000 +0400" channel="1tvamerica.am">
+    <title lang="hy">Հանրային քննարկում Տաթև Դանիելյանի հետ</title>
+    <icon src="https://1tv.am/images/program/1/33/film_530x300.jpeg" />
+  </programme>
+  <programme start="20261227010000 +0400" stop="20261227013000 +0400" channel="1tvamerica.am">
+    <title lang="en">First Studio</title>
+    <icon src="https://1tv.am/storage/tv-programs/26/09/18/hTJzCXqlbck7QgJh.webp" />
+  </programme>
+  <programme start="20261227013000 +0400" stop="20261227020000 +0400" channel="1tvamerica.am">
+    <title lang="en">Wait for Me</title>
+    <icon src="https://1tv.am/storage/tv-programs/26/09/18/Yec4ygnoHOrDrsEH.webp" />
+  </programme>
   <programme start="20261225234500 +0400" stop="20261226004500 +0400" channel="cartoonito.hd">
     <title lang="ru">Гризли и лемминги</title>
     <desc lang="ru">"Сотовый медведь", "Медведь юрского периода" и 4 др.</desc>
@@ -24576,17 +24734,17 @@
     <title lang="ru">Том и Джерри Гокко</title>
     <desc lang="ru">Рыбная тарелка / В кинотеатре / Кофейня</desc>
   </programme>
-  <programme start="20261226110000 +0400" stop="20261226112500 +0400" channel="cartoonito.hd">
+  <programme start="20261226110000 +0400" stop="20261226140000 +0400" channel="cartoonito.hd">
     <title lang="ru">Мистер Бин</title>
-    <desc lang="ru">"Автомобильные войны", "Свадьба"</desc>
+    <desc lang="ru">"Автомобильные войны", "Свадьба" и 11 др.</desc>
   </programme>
-  <programme start="20261226112500 +0400" stop="20261226113500 +0400" channel="cartoonito.hd">
+  <programme start="20261226140000 +0400" stop="20261226142000 +0400" channel="cartoonito.hd">
     <title lang="ru">Мистер Бин</title>
-    <desc lang="ru">Сестра!</desc>
+    <desc lang="ru">Качок Бин</desc>
   </programme>
-  <programme start="20261226113500 +0400" stop="20261226161500 +0400" channel="cartoonito.hd">
+  <programme start="20261226142000 +0400" stop="20261226161500 +0400" channel="cartoonito.hd">
     <title lang="ru">Мистер Бин</title>
-    <desc lang="ru">"Случай с котом", "Супертележка" и 18 др.</desc>
+    <desc lang="ru">"Новый друг", "Лифт" и 7 др.</desc>
   </programme>
   <programme start="20261226161500 +0400" stop="20261226163000 +0400" channel="cartoonito.hd">
     <title lang="ru">Суперпес Крипто спешит на помощь</title>
@@ -24711,6 +24869,78 @@
   <programme start="20261227104500 +0400" stop="20261227110000 +0400" channel="cartoonito.hd">
     <title lang="ru">Том и Джерри</title>
     <desc lang="ru">Положись на Мерли</desc>
+  </programme>
+  <programme start="20261227110000 +0400" stop="20261227161500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Борьба Бина", "Редкая птица" и 20 др.</desc>
+  </programme>
+  <programme start="20261227161500 +0400" stop="20261227163000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Суперпес Крипто спешит на помощь</title>
+    <desc lang="ru">Свистопляска с посылкой</desc>
+  </programme>
+  <programme start="20261227163000 +0400" stop="20261227170000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Картеры</title>
+    <desc lang="ru">"Лучший из маффинов", "Мы знакомы?"</desc>
+  </programme>
+  <programme start="20261227170000 +0400" stop="20261227172000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бэтвилс</title>
+    <desc lang="ru">"Тачки любят веселье", "Крутой Бэт-Трак"</desc>
+  </programme>
+  <programme start="20261227172000 +0400" stop="20261227173000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Знакомьтесь: Бэтвилс</title>
+    <desc lang="ru">Танец Биби</desc>
+  </programme>
+  <programme start="20261227173000 +0400" stop="20261227182000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Спокойно, Скуби-Ду</title>
+    <desc lang="ru">"Вечеринка в стиле 1899 года", "Игра цыплят"</desc>
+  </programme>
+  <programme start="20261227182000 +0400" stop="20261227183000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Лампуть</title>
+    <desc lang="ru">Суперлосьон</desc>
+  </programme>
+  <programme start="20261227183000 +0400" stop="20261227185500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Гризли и лемминги</title>
+    <desc lang="ru">"Свет мой, зеркальце, скажи...", "Гриззи Волшебник" и 1 др.</desc>
+  </programme>
+  <programme start="20261227185500 +0400" stop="20261227192500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Бен 10</title>
+    <desc lang="ru">"Мой охранник", "Колеса Фортуны"</desc>
+  </programme>
+  <programme start="20261227192500 +0400" stop="20261227195500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Ранчо динозавров: Исследователи острова</title>
+    <desc lang="ru">1–2 серии</desc>
+  </programme>
+  <programme start="20261227195500 +0400" stop="20261227205000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Никаких домашних животных", "Любительская съемка" и 2 др.</desc>
+  </programme>
+  <programme start="20261227205000 +0400" stop="20261227211900 +0400" channel="cartoonito.hd">
+    <title lang="ru">Малыши лемминги</title>
+    <desc lang="ru">"Просим на вечеринку", "Гонки на бревнах" и 1 др.</desc>
+  </programme>
+  <programme start="20261227211900 +0400" stop="20261227214000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Новые Луни Тюнз</title>
+    <desc lang="ru">31, 32, 33 серии</desc>
+  </programme>
+  <programme start="20261227214000 +0400" stop="20261227215000 +0400" channel="cartoonito.hd">
+    <title lang="ru">Том и Джерри Гокко</title>
+    <desc lang="ru">Пекарня Тома</desc>
+  </programme>
+  <programme start="20261227215000 +0400" stop="20261227224500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Спокойно, Скуби-Ду</title>
+    <desc lang="ru">"Коммерческая погоня", "Кухонный кошмар"</desc>
+  </programme>
+  <programme start="20261227224500 +0400" stop="20261227231500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Дом на колесах", "Дом с привидениями"</desc>
+  </programme>
+  <programme start="20261227231500 +0400" stop="20261227234500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Шоу Тома и Джерри</title>
+    <desc lang="ru">"Собачья работа", "Вовсе и не гадкий утенок" и 1 др.</desc>
+  </programme>
+  <programme start="20261227234500 +0400" stop="20261228004500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Гризли и лемминги</title>
+    <desc lang="ru">"Лемминги и паучок", "Шанс для медведя" и 4 др.</desc>
   </programme>
   <programme start="20261225230000 +0400" stop="20261226003000 +0400" channel="fashionbox.hd">
     <title lang="en">New York fashion week</title>
@@ -24863,6 +25093,54 @@
     <title lang="en">Homme</title>
     <desc lang="en">1 серия</desc>
   </programme>
+  <programme start="20261227120000 +0400" stop="20261227130000 +0400" channel="fashionbox.hd">
+    <title lang="en">Femme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261227130000 +0400" stop="20261227140000 +0400" channel="fashionbox.hd">
+    <title lang="en">Cities</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261227140000 +0400" stop="20261227150000 +0400" channel="fashionbox.hd">
+    <title lang="en">Look</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261227150000 +0400" stop="20261227160000 +0400" channel="fashionbox.hd">
+    <title lang="en">Cities</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261227160000 +0400" stop="20261227170000 +0400" channel="fashionbox.hd">
+    <title lang="en">Look</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261227170000 +0400" stop="20261227180000 +0400" channel="fashionbox.hd">
+    <title lang="en">Homme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261227180000 +0400" stop="20261227190000 +0400" channel="fashionbox.hd">
+    <title lang="en">Femme</title>
+    <desc lang="en">1 серия</desc>
+  </programme>
+  <programme start="20261227190000 +0400" stop="20261227200000 +0400" channel="fashionbox.hd">
+    <title lang="en">Cities</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261227200000 +0400" stop="20261227214000 +0400" channel="fashionbox.hd">
+    <title lang="en">Legend of Lagerfeld</title>
+    <desc lang="en">7–9 серии</desc>
+  </programme>
+  <programme start="20261227214000 +0400" stop="20261227220000 +0400" channel="fashionbox.hd">
+    <title lang="en">City Chic</title>
+    <desc lang="en">Лондон</desc>
+  </programme>
+  <programme start="20261227220000 +0400" stop="20261227230000 +0400" channel="fashionbox.hd">
+    <title lang="en">Luxury Life</title>
+    <desc lang="en">Невероятный дом фарфора Тяньжинь и Вирджин Галактик</desc>
+  </programme>
+  <programme start="20261227230000 +0400" stop="20261228003000 +0400" channel="fashionbox.hd">
+    <title lang="en">New York fashion week</title>
+    <desc lang="en">Spring Summer 2019</desc>
+  </programme>
   <programme start="20261226000000 +0400" stop="20261226010000 +0400" channel="hgtv.hd">
     <title lang="ru">Спасение мотелей</title>
     <desc lang="ru">3 серия — Solvang Solve</desc>
@@ -24906,17 +25184,17 @@
     <title lang="ru">Жертвы ремонта</title>
     <desc lang="ru">3 серия — The Ghosts Of Exxx-Wives' Past</desc>
   </programme>
-  <programme start="20261226110000 +0400" stop="20261226113000 +0400" channel="hgtv.hd">
+  <programme start="20261226110000 +0400" stop="20261226130000 +0400" channel="hgtv.hd">
     <title lang="ru">Жизнь в Мексике</title>
-    <desc lang="ru">2 сезон, 6 серия — Romance In Puerto Vallarta</desc>
+    <desc lang="ru">2 сезон, 6, 18, 8, 9 серии</desc>
   </programme>
-  <programme start="20261226113000 +0400" stop="20261226130000 +0400" channel="hgtv.hd">
-    <title lang="ru">Жизнь в Мексике</title>
-    <desc lang="ru">2 сезон, 18, 8, 9 серии</desc>
-  </programme>
-  <programme start="20261226130000 +0400" stop="20261226150000 +0400" channel="hgtv.hd">
+  <programme start="20261226130000 +0400" stop="20261226140000 +0400" channel="hgtv.hd">
     <title lang="ru">Несносный ремонт</title>
-    <desc lang="ru">2 сезон, 1 серия — Marriage Mulligan — 2 серия — Out Of The Gray</desc>
+    <desc lang="ru">2 сезон, 1 серия — Marriage Mulligan</desc>
+  </programme>
+  <programme start="20261226140000 +0400" stop="20261226150000 +0400" channel="hgtv.hd">
+    <title lang="ru">Несносный ремонт</title>
+    <desc lang="ru">2 сезон, 2 серия — Out Of The Gray</desc>
   </programme>
   <programme start="20261226150000 +0400" stop="20261226170000 +0400" channel="hgtv.hd">
     <title lang="ru">Неограненный алмаз: Италия</title>
@@ -25001,6 +25279,70 @@
   <programme start="20261227100000 +0400" stop="20261227110000 +0400" channel="hgtv.hd">
     <title lang="ru">Дом в новом свете</title>
     <desc lang="ru">1 серия — Bachelor Pad To Family Home — 2 серия — No Place Like Home</desc>
+  </programme>
+  <programme start="20261227110000 +0400" stop="20261227130000 +0400" channel="hgtv.hd">
+    <title lang="ru">Короли бассейнов</title>
+    <desc lang="ru">7 сезон, 1 серия — Georgia Peach Pool Paradise — 4 серия — Texas-Sized Retreat</desc>
+  </programme>
+  <programme start="20261227130000 +0400" stop="20261227150000 +0400" channel="hgtv.hd">
+    <title lang="ru">Пляжный вопрос</title>
+    <desc lang="ru">13, 14, 1, 2 серии</desc>
+  </programme>
+  <programme start="20261227150000 +0400" stop="20261227160000 +0400" channel="hgtv.hd">
+    <title lang="ru">Преображенный квартал</title>
+    <desc lang="ru">9 серия — Craftsman and Classy Cape Cod</desc>
+  </programme>
+  <programme start="20261227160000 +0400" stop="20261227170000 +0400" channel="hgtv.hd">
+    <title lang="ru">Преображенный квартал</title>
+    <desc lang="ru">2 сезон, 1 серия — The Hamptons And Gatsby</desc>
+  </programme>
+  <programme start="20261227170000 +0400" stop="20261227190000 +0400" channel="hgtv.hd">
+    <title lang="ru">Маленькое Рождество</title>
+    <desc lang="ru">3 серия — A Small Retro Christmas — 4 серия — Miniature Dream Vacation Home</desc>
+  </programme>
+  <programme start="20261227190000 +0400" stop="20261227200000 +0400" channel="hgtv.hd">
+    <title lang="ru">Аренда на прожарку</title>
+    <desc lang="ru">2, 4 серии</desc>
+  </programme>
+  <programme start="20261227200000 +0400" stop="20261227210000 +0400" channel="hgtv.hd">
+    <title lang="ru">Ремонт в Лас-Вегасе</title>
+    <desc lang="ru">2 сезон, 5 серия — Me, Compromise?</desc>
+  </programme>
+  <programme start="20261227210000 +0400" stop="20261227220000 +0400" channel="hgtv.hd">
+    <title lang="ru">Жертвы ремонта</title>
+    <desc lang="ru">3 серия — The Ghosts Of Exxx-Wives' Past</desc>
+  </programme>
+  <programme start="20261227220000 +0400" stop="20261227230000 +0400" channel="hgtv.hd">
+    <title lang="ru">Ремонт по-гавайски</title>
+    <desc lang="ru">3 сезон, 4 серия — Squatter Shutdown</desc>
+  </programme>
+  <programme start="20261227230000 +0400" stop="20261228000000 +0400" channel="hgtv.hd">
+    <title lang="ru">Дар к дизайну</title>
+    <desc lang="ru">9 серия — All Decked Out — 10 серия — Making A House A Home</desc>
+  </programme>
+  <programme start="20261228000000 +0400" stop="20261228010000 +0400" channel="hgtv.hd">
+    <title lang="ru">Ремонт по-гавайски</title>
+    <desc lang="ru">3 сезон, 5 серия — Mango Money Pit</desc>
+  </programme>
+  <programme start="20261228010000 +0400" stop="20261228020000 +0400" channel="hgtv.hd">
+    <title lang="ru">Аренда на прожарку</title>
+    <desc lang="ru">10, 7 серии</desc>
+  </programme>
+  <programme start="20261228020000 +0400" stop="20261228030000 +0400" channel="hgtv.hd">
+    <title lang="ru">Самые ужасные дома Америки</title>
+    <desc lang="ru">8 сезон, 6 серия — The Ultimate Ugly Renovation</desc>
+  </programme>
+  <programme start="20261228030000 +0400" stop="20261228033000 +0400" channel="hgtv.hd">
+    <title lang="ru">Будьте как дома</title>
+    <desc lang="ru">3 серия — Nova Scotia — 4 серия — Spain</desc>
+  </programme>
+  <programme start="20261228033000 +0400" stop="20261228070000 +0400" channel="hgtv.hd">
+    <title lang="ru">Будьте как дома</title>
+    <desc lang="ru">4 серия — Spain</desc>
+  </programme>
+  <programme start="20261228070000 +0400" stop="20261228073000 +0400" channel="hgtv.hd">
+    <title lang="ru">Охотники за недвижимостью 118</title>
+    <desc lang="ru">2 серия — Buying Bigger For Twins</desc>
   </programme>
   <programme start="20261226000000 +0400" stop="20261226003000 +0400" channel="luxury.hd">
     <title lang="ru">Азия люкс</title>
