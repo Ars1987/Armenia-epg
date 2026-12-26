@@ -1703,6 +1703,10 @@
     <title lang="hy">Լուրեր հավելված</title>
     <icon src="https://1tv.am/images/program/1/471/1.jpeg" />
   </programme>
+  <programme start="20261226224000 +0400" stop="20261226230000 +0400" channel="am3abr">
+    <title lang="hy">Հանրային քննարկում Տաթև Դանիելյանի հետ</title>
+    <icon src="https://1tv.am/storage/tv-programs/26/09/21/Wlc28dvVQvRWXllk.webp" />
+  </programme>
   <programme start="20261226000000 +0400" stop="20261226000300 +0400" channel="atv.am">
     <title lang="hy">Օրհներգ</title>
   </programme>
@@ -24085,51 +24089,51 @@
   </programme>
   <programme start="20261226000000 +0400" stop="20261226010000 +0400" channel="1tvinternational.am">
     <title lang="hy">Բառ առ բառ</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798267413" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225200000.jpg?1798268455" />
   </programme>
   <programme start="20261226010000 +0400" stop="20261226020000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225210000.jpg?1798267413" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225210000.jpg?1798268455" />
   </programme>
   <programme start="20261226020000 +0400" stop="20261226030000 +0400" channel="1tvinternational.am">
     <title lang="hy">Մերոնք</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225220000.jpg?1798267413" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225220000.jpg?1798268455" />
   </programme>
   <programme start="20261226030000 +0400" stop="20261226040000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225230000.jpg?1798267413" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261225230000.jpg?1798268455" />
   </programme>
   <programme start="20261226040000 +0400" stop="20261226050000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226000000.jpg?1798267413" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226000000.jpg?1798268455" />
   </programme>
   <programme start="20261226050000 +0400" stop="20261226060000 +0400" channel="1tvinternational.am">
     <title lang="hy">Անկախություն</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226010000.jpg?1798267413" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226010000.jpg?1798268455" />
   </programme>
   <programme start="20261226060000 +0400" stop="20261226070000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226020000.jpg?1798267413" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226020000.jpg?1798268455" />
   </programme>
   <programme start="20261226070000 +0400" stop="20261226080000 +0400" channel="1tvinternational.am">
     <title lang="hy">Հարցազրույց Աննա Դանիելյանի հետ</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226030000.jpg?1798267413" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226030000.jpg?1798268455" />
   </programme>
   <programme start="20261226080000 +0400" stop="20261226090000 +0400" channel="1tvinternational.am">
     <title lang="hy">Արհեստական և բանական</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226040000.jpg?1798267413" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226040000.jpg?1798268455" />
   </programme>
   <programme start="20261226090000 +0400" stop="20261226100000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226050000.jpg?1798267413" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226050000.jpg?1798268455" />
   </programme>
   <programme start="20261226100000 +0400" stop="20261226110000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-en.png" />
+    <icon src="https://live.1tv.am/p/img/thumb/am2abr/20261226060000.jpg?1798268455" />
   </programme>
   <programme start="20261226110000 +0400" stop="20261226120000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
-    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
+    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-en.png" />
   </programme>
   <programme start="20261226120000 +0400" stop="20261226130000 +0400" channel="1tvinternational.am">
     <title lang="hy">Հանրայինի արխիվից</title>
@@ -24165,6 +24169,10 @@
   </programme>
   <programme start="20261226200000 +0400" stop="20261226210000 +0400" channel="1tvinternational.am">
     <title lang="en">Program</title>
+    <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
+  </programme>
+  <programme start="20261226210000 +0400" stop="20261226220000 +0400" channel="1tvinternational.am">
+    <title lang="hy">Լուրեր</title>
     <icon src="https://live.1tv.am/p/img/channel/am2abr-vod-am-gray.png" />
   </programme>
   <programme start="20261225233000 +0400" stop="20261226000500 +0400" channel="1tvamerica.am">
@@ -24359,21 +24367,21 @@
     <title lang="ru">Бэтвилс</title>
     <desc lang="ru">23–24 серии</desc>
   </programme>
-  <programme start="20261226102500 +0400" stop="20261226104000 +0400" channel="cartoonito.hd">
+  <programme start="20261226102500 +0400" stop="20261226105000 +0400" channel="cartoonito.hd">
     <title lang="ru">Ранчо динозавров: Исследователи острова</title>
-    <desc lang="ru">23 серия</desc>
-  </programme>
-  <programme start="20261226104000 +0400" stop="20261226105000 +0400" channel="cartoonito.hd">
-    <title lang="ru">Ранчо динозавров: Исследователи острова</title>
-    <desc lang="ru">24 серия</desc>
+    <desc lang="ru">23–24 серии</desc>
   </programme>
   <programme start="20261226105000 +0400" stop="20261226110000 +0400" channel="cartoonito.hd">
     <title lang="ru">Том и Джерри Гокко</title>
     <desc lang="ru">Рыбная тарелка / В кинотеатре / Кофейня</desc>
   </programme>
-  <programme start="20261226110000 +0400" stop="20261226161500 +0400" channel="cartoonito.hd">
+  <programme start="20261226110000 +0400" stop="20261226111000 +0400" channel="cartoonito.hd">
     <title lang="ru">Мистер Бин</title>
-    <desc lang="ru">"Автомобильные войны", "Свадьба" и 21 др.</desc>
+    <desc lang="ru">Автомобильные войны</desc>
+  </programme>
+  <programme start="20261226111000 +0400" stop="20261226161500 +0400" channel="cartoonito.hd">
+    <title lang="ru">Мистер Бин</title>
+    <desc lang="ru">"Свадьба", "Сестра!" и 20 др.</desc>
   </programme>
   <programme start="20261226161500 +0400" stop="20261226163000 +0400" channel="cartoonito.hd">
     <title lang="ru">Суперпес Крипто спешит на помощь</title>
@@ -24693,9 +24701,13 @@
     <title lang="ru">Жертвы ремонта</title>
     <desc lang="ru">3 серия — The Ghosts Of Exxx-Wives' Past</desc>
   </programme>
-  <programme start="20261226110000 +0400" stop="20261226130000 +0400" channel="hgtv.hd">
+  <programme start="20261226110000 +0400" stop="20261226113000 +0400" channel="hgtv.hd">
     <title lang="ru">Жизнь в Мексике</title>
-    <desc lang="ru">2 сезон, 6, 18, 8, 9 серии</desc>
+    <desc lang="ru">2 сезон, 6 серия — Romance In Puerto Vallarta</desc>
+  </programme>
+  <programme start="20261226113000 +0400" stop="20261226130000 +0400" channel="hgtv.hd">
+    <title lang="ru">Жизнь в Мексике</title>
+    <desc lang="ru">2 сезон, 18, 8, 9 серии</desc>
   </programme>
   <programme start="20261226130000 +0400" stop="20261226150000 +0400" channel="hgtv.hd">
     <title lang="ru">Несносный ремонт</title>
