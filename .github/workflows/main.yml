@@ -25,11 +25,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install requests beautifulsoup4 lxml
-
-      - name: Test 5 TV curl
-        run: |
-          curl -L -sS -o /dev/null -w "5 TV curl HTTP: %{http_code}\n" "https://www.5tv.am/schedule.html"
-
+     
       - name: Generate EPG
         run: |
           if [ -f epg.py ]; then
