@@ -3,7 +3,8 @@ name: Update Armenia EPG
 
 on:
   schedule:
-    - cron: '15 3 * * *'
+    - cron: '15 3 * * 0,2-6'
+    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 permissions:
