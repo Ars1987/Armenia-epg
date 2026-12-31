@@ -1,4 +1,4 @@
-import requests, json, os, re
+import requests, json, os, re, argparse
 import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 from datetime import datetime, timedelta
@@ -209,9 +209,11 @@ def parse_fast(text,key):
             if k in result and isinstance(c.get('programs'),list): result[k].extend(fast_events(c['programs']))
     return {k:unique(v) for k,v in result.items()}
 
-def get_fast_channels():
+def get_fast_channels(required=None):
     result={k:[] for k in FAST}; end=datetime.combine(TODAY+timedelta(days=DAYS),datetime.min.time(),TZ)
+    required = set(FAST if required is None else required)
     for k in FAST:
+        if k not in required: continue
         if result[k] and max(p['stop'] for p in result[k])>=end: continue
         url='https://fasttv.am/hy/fast-sports/'+k
         for rsc in (False,True):
@@ -522,61 +524,139 @@ def get_mobikino(api=MOBI_API, url=MOBI_URL, label='MobiKino Цветняшки'
     print(label, 'Programmes:', len(result))
     return result
 
-def main():
+# A full update runs every Monday (Yerevan); other days use cached coverage.
+# The three live.1tv.am feeds often have a short horizon.
+DAILY_CHANNELS = {'am3abr', '1tvinternational.am', '1tvamerica.am'}
+MIN_COVERAGE = timedelta(hours=48)
+MAX_GAP = timedelta(minutes=15)
+MAX_TOTAL_GAP = timedelta(minutes=30)
+
+
+def has_enough_schedule(items, now):
+    """Check coverage from now to +48h; small broadcast gaps are tolerated."""
+    target = now + MIN_COVERAGE
+    cursor = now
+    total_gap = timedelta(0)
+    for p in sorted(items, key=lambda p: p['start']):
+        a, b = p['start'], p['stop']
+        if b <= cursor or b <= a or not p.get('title'):
+            continue
+        if a > cursor:
+            gap = min(a, target) - cursor
+            if gap > MAX_GAP:
+                return False
+            total_gap += gap
+            if total_gap > MAX_TOTAL_GAP:
+                return False
+        # Require a real programme to reach the end, not an isolated later entry.
+        if a >= target:
+            return False
+        cursor = max(cursor, b)
+        if cursor >= target:
+            return True
+    return False
+
+
+def collect_sources(old, now, force_full=False):
+    full = force_full or now.weekday() == 0
+    needed = {k for k in CHANNELS
+              if full or k in DAILY_CHANNELS or not has_enough_schedule(old[k], now)}
+    print('Update mode:', 'FULL' if full else 'SMART')
+    print('Channels to fetch:', len(needed), 'of', len(CHANNELS))
+    print('Channels from cache:', len(CHANNELS) - len(needed))
+    for k in CHANNELS:
+        if k not in needed:
+            print('CACHE:', CHANNELS[k], '(48h coverage)')
+    # Store functions, not results: no request until a channel needs an update.
+    fetchers = {
+        '1tv.am': lambda: get_first_channel(),
+        'armenia.tv': lambda: get_gisher('armenia'),
+        'am3abr': lambda: get_news_channel(),
+        'atv.am': lambda: get_mail_channel('2944', 'ATV'),
+        'kentron.am': lambda: get_mail_channel('2788', 'Kentron'),
+        'norhayastan.am': lambda: get_mail_channel('2862', 'Նոր Հայաստան HD'),
+        'artn.am': lambda: get_artn(),
+        'usarmenia.am': lambda: get_mail_channel('2943', 'USArmenia'),
+        '1tvinternational.am': lambda: get_news_channel('am2abr', 'International'),
+        '1tvamerica.am': lambda: get_news_channel('am4abr', 'America'),
+        '5tv.am': lambda: get_gisher('ararat-tv'),
+        'delta.am': lambda: get_delta(),
+        'boon.am': lambda: get_boon(),
+        'tsayg.am': lambda: get_tvmost('tsayg'),
+        'syunik.am': lambda: get_tvmost('syunik-tv'),
+        'fortuna.am': lambda: get_tvmost('fortuna-tv'),
+        'ararat.am': lambda: get_tvmost('ararat-tv'),
+        'tavush.am': lambda: get_tvmost('tavush-tv'),
+        'lori.am': lambda: get_tvmost('lori-tv'),
+        'shoghakat.am': lambda: get_gisher('shoghakat-tv'),
+        'h2.am': lambda: get_tvmost('h2'),
+        'shant.am': lambda: get_tvmost('shant'),
+        'shantgyumri.am': lambda: get_tvmost('shant-gyumri'),
+        'yerkirmedia.am': lambda: get_tvmost('yerkir-media'),
+        'noyantapan.am': lambda: get_tvmost('noyan-tapan'),
+        'alphanews.am': lambda: get_tvmost('alpha-news'),
+        'geghama.am': lambda: get_tvmost('geghama-tv'),
+        'abn.am': lambda: get_tvmost('abn'),
+        '5tvplus.am': lambda: get_gisher('5tv-plus'),
+        'cineman.am': lambda: get_tvmost('kinoman'),
+        'bazmots.am': lambda: get_tvmost('bazmots'),
+        'khaghaliq.am': lambda: get_tvmost('khaghaliq'),
+        'atvtava.am': lambda: get_tvmost('tava-tv'),
+        'fitness.am': lambda: get_tvmost('fitness'),
+        'lifehack.am': lambda: get_tvmost('lifehack'),
+        'haytv.am': lambda: get_tvmost('hay-tv'),
+        'muzzon.am': lambda: get_tvmost('muzzon'),
+        'armeniapremium.am': lambda: get_tvmost('armenia-premium'),
+        'haykino.am': lambda: get_tvmost('hay-kino'),
+        'jantv.am': lambda: get_tvmost('jan-tv'),
+        'sineman.am': lambda: get_tvmost('sineman'),
+        'tuntunik.am': lambda: get_tvmost('tuntunik'),
+        'comedy.am': lambda: get_tvmost('komedi'),
+        'armtoon.am': lambda: get_gisher('armtoon'),
+        'cartoonito.hd': lambda: get_cartoonito(),
+        'fashionbox.hd': lambda: get_cartoonito(FASHIONBOX_URL, 'FashionBox'),
+        'hgtv.hd': lambda: get_cartoonito(HGTV_URL, 'HGTV'),
+        'luxury.hd': lambda: get_mail_channel('2860', 'Luxury HD'),
+        'cctv4.hd': lambda: get_mail_channel('2202', 'CCTV-4 HD', 'moskva', '70'),
+        'nano.hd': lambda: get_mail_channel('2396', 'NANO HD'),
+        'songtvarmenia.hd': lambda: get_mail_channel('2026', 'SongTV Armenia HD'),
+        'songtvrussia.hd': lambda: get_mail_channel('2486', 'SongTV Russia HD'),
+        'cvetnyashki.tv': lambda: get_mobikino(),
+        'englishclub.hd': lambda: get_mobikino(ENGLISH_API, ENGLISH_URL, 'English Club'),
+        'planb.hd': lambda: get_mobikino(PLANB_API, PLANB_URL, 'Plan B HD'),
+    }
+    fetchers.update({k: lambda slug=slug: get_antifriz(slug)
+                     for k, (_, slug) in ANTI.items()})
+    assert set(fetchers) | set(FAST) == set(CHANNELS), 'Missing channel source'
+    fresh = {}
+    fast_needed = needed.intersection(FAST)
+    if fast_needed:
+        try:
+            result = get_fast_channels(fast_needed)
+            for k in fast_needed:
+                fresh[k] = result.get(k, [])
+        except Exception as e:
+            print('Fast Sports: cached schedule preserved:', e)
+    for k, fetch in fetchers.items():
+        if k not in needed:
+            continue
+        try:
+            print('FETCH:', CHANNELS[k])
+            fresh[k] = fetch() or []
+            if not fresh[k]:
+                print('WARNING:', CHANNELS[k], 'no fresh data; using cache')
+        except Exception as e:
+            print('WARNING:', CHANNELS[k], 'source failed; using cache:', e)
+    return fresh
+
+
+def main(force_full=False):
+    global TODAY
+    now = datetime.now(TZ)
+    TODAY = now.date()
     old=load_old(); tv=ET.Element('tv',{'generator-info-name':'Armenia EPG'})
     for k,name in CHANNELS.items(): ET.SubElement(ET.SubElement(tv,'channel',{'id':k}),'display-name').text=name
-    sources={'1tv.am':get_first_channel(),'armenia.tv':get_gisher('armenia'),'am3abr':get_news_channel(),'atv.am':get_mail_channel('2944','ATV'),'kentron.am':get_mail_channel('2788','Kentron'),'norhayastan.am':get_mail_channel('2862','Նոր Հայաստան HD')}
-    sources['artn.am'] = get_artn()
-    sources['usarmenia.am'] = get_mail_channel('2943','USArmenia')
-    sources['1tvinternational.am'] = get_news_channel('am2abr', 'International')
-    sources['1tvamerica.am'] = get_news_channel('am4abr', 'America')
-    sources.update(get_fast_channels())
-    sources['5tv.am'] = get_gisher('ararat-tv')
-    sources['delta.am'] = get_delta()
-    sources['boon.am'] = get_boon()
-    sources['tsayg.am'] = get_tvmost('tsayg')
-    sources['syunik.am'] = get_tvmost('syunik-tv')
-    sources['fortuna.am'] = get_tvmost('fortuna-tv')
-    sources['ararat.am'] = get_tvmost('ararat-tv')
-    sources['tavush.am'] = get_tvmost('tavush-tv')
-    sources['lori.am'] = get_tvmost('lori-tv')
-    sources['shoghakat.am'] = get_gisher('shoghakat-tv')
-    sources['h2.am'] = get_tvmost('h2')
-    sources['shant.am'] = get_tvmost('shant')
-    sources['shantgyumri.am'] = get_tvmost('shant-gyumri')
-    sources['yerkirmedia.am'] = get_tvmost('yerkir-media')
-    sources['noyantapan.am'] = get_tvmost('noyan-tapan')
-    sources['alphanews.am'] = get_tvmost('alpha-news')
-    sources['geghama.am'] = get_tvmost('geghama-tv')
-    sources['abn.am'] = get_tvmost('abn')
-    sources['5tvplus.am'] = get_gisher('5tv-plus')
-    sources['cineman.am'] = get_tvmost('kinoman')
-    sources['bazmots.am'] = get_tvmost('bazmots')
-    sources['khaghaliq.am'] = get_tvmost('khaghaliq')
-    sources['atvtava.am'] = get_tvmost('tava-tv')
-    sources['fitness.am'] = get_tvmost('fitness')
-    sources['lifehack.am'] = get_tvmost('lifehack')
-    sources['haytv.am'] = get_tvmost('hay-tv')
-    sources['muzzon.am'] = get_tvmost('muzzon')
-    sources['armeniapremium.am'] = get_tvmost('armenia-premium')
-    sources['haykino.am'] = get_tvmost('hay-kino')
-    sources['jantv.am'] = get_tvmost('jan-tv')
-    sources['sineman.am'] = get_tvmost('sineman')
-    sources['tuntunik.am'] = get_tvmost('tuntunik')
-    sources['comedy.am'] = get_tvmost('komedi')
-    sources['armtoon.am'] = get_gisher('armtoon')
-    sources['cartoonito.hd'] = get_cartoonito()
-    sources['fashionbox.hd'] = get_cartoonito(FASHIONBOX_URL, 'FashionBox')
-    sources['hgtv.hd'] = get_cartoonito(HGTV_URL, 'HGTV')
-    sources['luxury.hd'] = get_mail_channel('2860', 'Luxury HD')
-    sources['cctv4.hd'] = get_mail_channel('2202', 'CCTV-4 HD', 'moskva', '70')
-    sources['nano.hd'] = get_mail_channel('2396', 'NANO HD')
-    sources['songtvarmenia.hd'] = get_mail_channel('2026', 'SongTV Armenia HD')
-    sources['songtvrussia.hd'] = get_mail_channel('2486', 'SongTV Russia HD')
-    sources['cvetnyashki.tv'] = get_mobikino()
-    sources['englishclub.hd'] = get_mobikino(ENGLISH_API, ENGLISH_URL, 'English Club')
-    sources['planb.hd'] = get_mobikino(PLANB_API, PLANB_URL, 'Plan B HD')
-    for k,(_,slug) in ANTI.items(): sources[k]=get_antifriz(slug)
+    sources = collect_sources(old, now, force_full)
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'cartoonito.hd'), 'url').text = CARTOONITO_URL + 'na_segodnya/'
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'fashionbox.hd'), 'url').text = FASHIONBOX_URL + 'na_segodnya/'
     ET.SubElement(next(c for c in tv.findall('channel') if c.get('id') == 'hgtv.hd'), 'url').text = HGTV_URL + 'na_segodnya/'
@@ -613,4 +693,8 @@ def main():
     ET.indent(tv,space='  '); ET.ElementTree(tv).write('epg.xml.tmp',encoding='utf-8',xml_declaration=True); ET.parse('epg.xml.tmp'); os.replace('epg.xml.tmp','epg.xml')
     print('XML encoding: UTF-8'); print('Total channels:',len(CHANNELS)); print('Total programmes:',total); print('EPG successfully generated')
 
-if __name__=='__main__': main()
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description='Armenia EPG')
+    parser.add_argument('--full', action='store_true', help='Refresh all channels')
+    args = parser.parse_args()
+    main(force_full=args.full)
